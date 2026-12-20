@@ -1,0 +1,1312 @@
+{"idx": 25664, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 4585, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9033333333333333, "latency": null, "raw": ""}
+{"idx": 9895, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 21163, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7733333333333333, "latency": null, "raw": ""}
+{"idx": 11771, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 6582, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8466666666666667, "latency": null, "raw": ""}
+{"idx": 20801, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17973, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10492, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 3410, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 13738, "split": "val", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.5266666666666666, "latency": null, "raw": ""}
+{"idx": 1950, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 20944, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 5089, "split": "val", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.8366666666666667, "latency": null, "raw": ""}
+{"idx": 24346, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4890, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 19446, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7866666666666666, "latency": null, "raw": ""}
+{"idx": 7463, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9299999999999999, "latency": null, "raw": ""}
+{"idx": 11398, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 2397, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 24496, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4695, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13880, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 25729, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17496, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 9063, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9133333333333333, "latency": null, "raw": ""}
+{"idx": 22269, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 3661, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 9568, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.76, "latency": null, "raw": ""}
+{"idx": 1473, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 24996, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 8739, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16334, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 348, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 21265, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 20406, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.71, "latency": null, "raw": ""}
+{"idx": 18171, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 9287, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.91, "latency": null, "raw": ""}
+{"idx": 11810, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6669, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 16238, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7933333333333333, "latency": null, "raw": ""}
+{"idx": 21111, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8666666666666667, "latency": null, "raw": ""}
+{"idx": 12159, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": null, "raw": ""}
+{"idx": 24924, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 22609, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26038, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20973, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7883, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 8451, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 11268, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 7157, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 25670, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 1719, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 18695, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 9979, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17260, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 9513, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8466666666666667, "latency": null, "raw": ""}
+{"idx": 20632, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7899, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6495, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 11532, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9566666666666667, "latency": null, "raw": ""}
+{"idx": 4368, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 13706, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 22134, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9366666666666666, "latency": null, "raw": ""}
+{"idx": 18065, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18429, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10137, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 16764, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 5529, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13827, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16746, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 18196, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 4242, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 21751, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.94, "latency": null, "raw": ""}
+{"idx": 5682, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 17055, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1757, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8166666666666667, "latency": null, "raw": ""}
+{"idx": 22569, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16046, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 25305, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1376, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19228, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23367, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 7411, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8533333333333333, "latency": null, "raw": ""}
+{"idx": 22633, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13335, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 13118, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 9927, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4365, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8766666666666667, "latency": null, "raw": ""}
+{"idx": 3251, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 15194, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 4041, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12011, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1985, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 10138, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9133333333333333, "latency": null, "raw": ""}
+{"idx": 6315, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 21126, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.94, "latency": null, "raw": ""}
+{"idx": 14594, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13951, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 23501, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 5907, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 13180, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 5839, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 24433, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8533333333333333, "latency": null, "raw": ""}
+{"idx": 24622, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9566666666666667, "latency": null, "raw": ""}
+{"idx": 9949, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.74, "latency": null, "raw": ""}
+{"idx": 10181, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 23193, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10771, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7333333333333334, "latency": null, "raw": ""}
+{"idx": 15117, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9166666666666666, "latency": null, "raw": ""}
+{"idx": 19414, "split": "val", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.5233333333333333, "latency": null, "raw": ""}
+{"idx": 9612, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18097, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9366666666666666, "latency": null, "raw": ""}
+{"idx": 8118, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18159, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 18677, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2717, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 17738, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 794, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 2122, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20092, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11063, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7266666666666667, "latency": null, "raw": ""}
+{"idx": 14381, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.6666666666666667, "latency": null, "raw": ""}
+{"idx": 6220, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 19204, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12932, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 11594, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17331, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11274, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9566666666666667, "latency": null, "raw": ""}
+{"idx": 1118, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8466666666666667, "latency": null, "raw": ""}
+{"idx": 1418, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.91, "latency": null, "raw": ""}
+{"idx": 16810, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 11527, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 4954, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 9372, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23451, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 5573, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9299999999999999, "latency": null, "raw": ""}
+{"idx": 4618, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9299999999999999, "latency": null, "raw": ""}
+{"idx": 1323, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 15550, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 8033, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.5633333333333334, "latency": null, "raw": ""}
+{"idx": 2280, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 6007, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.76, "latency": null, "raw": ""}
+{"idx": 649, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 7137, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 8163, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7133333333333334, "latency": null, "raw": ""}
+{"idx": 14677, "split": "val", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.57, "latency": null, "raw": ""}
+{"idx": 13554, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 15245, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 12377, "split": "val", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8333333333333334, "latency": null, "raw": ""}
+{"idx": 28128, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 40517, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 47091, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 48540, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 35532, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 30217, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 37668, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 28984, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 31142, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9233333333333333, "latency": null, "raw": ""}
+{"idx": 27296, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7433333333333333, "latency": null, "raw": ""}
+{"idx": 33231, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 41984, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 48905, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 27975, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44229, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 41631, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 36608, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44611, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 46113, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 48373, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6366666666666667, "latency": null, "raw": ""}
+{"idx": 27749, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6866666666666666, "latency": null, "raw": ""}
+{"idx": 40792, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 36757, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8933333333333333, "latency": null, "raw": ""}
+{"idx": 32264, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 35494, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8866666666666667, "latency": null, "raw": ""}
+{"idx": 51566, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 36993, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.6466666666666666, "latency": null, "raw": ""}
+{"idx": 40424, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 45631, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.76, "latency": null, "raw": ""}
+{"idx": 45664, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 41296, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 29222, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 40676, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 49183, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 36000, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7133333333333334, "latency": null, "raw": ""}
+{"idx": 40672, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 37898, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 45905, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.7266666666666667, "latency": null, "raw": ""}
+{"idx": 39431, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.83, "latency": null, "raw": ""}
+{"idx": 44809, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 43563, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6733333333333333, "latency": null, "raw": ""}
+{"idx": 34697, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 27362, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8666666666666667, "latency": null, "raw": ""}
+{"idx": 42431, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8766666666666667, "latency": null, "raw": ""}
+{"idx": 31577, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7533333333333333, "latency": null, "raw": ""}
+{"idx": 49626, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 50456, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 36630, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 34009, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.76, "latency": null, "raw": ""}
+{"idx": 49734, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": null, "raw": ""}
+{"idx": 28851, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 37636, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.7133333333333334, "latency": null, "raw": ""}
+{"idx": 39070, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 44711, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39823, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 30197, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 35906, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9433333333333334, "latency": null, "raw": ""}
+{"idx": 32738, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 30425, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 42123, "split": "val", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 75036, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63356, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 73162, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61426, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54532, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 62052, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56993, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73887, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59216, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63966, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 76825, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 67086, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 62341, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 69597, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56203, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72883, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74465, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 71754, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68551, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 77392, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 57633, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53844, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66288, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55295, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68650, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 62213, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72715, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 57780, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54850, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68896, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 57058, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56582, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56012, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 64996, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 72570, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.78, "latency": null, "raw": ""}
+{"idx": 68673, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66989, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 75661, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66203, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61367, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59843, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56602, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 61190, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61626, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 71597, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55388, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66545, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 60476, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 52821, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61294, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 69604, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 77273, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54260, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59472, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72738, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58878, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 60755, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.8, "latency": null, "raw": ""}
+{"idx": 56557, "split": "val", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 79785, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 82000, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 82201, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 80936, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 78515, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 84405, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 85337, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 78032, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 79521, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 81871, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 79882, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 84584, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 86906, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 86451, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 78302, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 79164, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": null, "raw": ""}
+{"idx": 81531, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 80050, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 77713, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 79249, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 84737, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78083, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 79046, "split": "val", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 88963, "split": "val", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 88235, "split": "val", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 88001, "split": "val", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 89602, "split": "val", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 88159, "split": "val", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 91501, "split": "val", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 89984, "split": "val", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.8133333333333334, "latency": null, "raw": ""}
+{"idx": 91098, "split": "val", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.75, "latency": null, "raw": ""}
+{"idx": 91779, "split": "val", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.7633333333333333, "latency": null, "raw": ""}
+{"idx": 91812, "split": "val", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.8633333333333333, "latency": null, "raw": ""}
+{"idx": 91809, "split": "val", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.81, "latency": null, "raw": ""}
+{"idx": 91813, "split": "val", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.8266666666666667, "latency": null, "raw": ""}
+{"idx": 24552, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.87, "latency": null, "raw": ""}
+{"idx": 9227, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1228, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26009, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8466666666666667, "latency": null, "raw": ""}
+{"idx": 9608, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 23474, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2273, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 25343, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 14247, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19783, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9433333333333334, "latency": null, "raw": ""}
+{"idx": 20275, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 16033, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17049, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11918, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 19597, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8766666666666667, "latency": null, "raw": ""}
+{"idx": 5181, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 7522, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 5695, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 6746, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 17243, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 22137, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 11404, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12449, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 664, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 15405, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8566666666666667, "latency": null, "raw": ""}
+{"idx": 24385, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 22706, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6527, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12131, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 15479, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 18606, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 9304, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13614, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12874, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.88, "latency": null, "raw": ""}
+{"idx": 19628, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 4583, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7933333333333333, "latency": null, "raw": ""}
+{"idx": 12273, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 7559, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2702, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 19862, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 11742, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 21464, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 23442, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 17044, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10072, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 4538, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9066666666666666, "latency": null, "raw": ""}
+{"idx": 19390, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 9669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 20934, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 25961, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 17562, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20593, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18529, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 25467, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10579, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 6412, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19102, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 285, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17367, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 21383, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 2573, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 5848, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23395, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13575, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 10258, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14078, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.55, "latency": null, "raw": ""}
+{"idx": 11796, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7866666666666666, "latency": null, "raw": ""}
+{"idx": 23884, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6064, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20143, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7166666666666667, "latency": null, "raw": ""}
+{"idx": 8340, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14351, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 16396, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 12041, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12165, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7833333333333333, "latency": null, "raw": ""}
+{"idx": 17674, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26006, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 4808, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8200000000000001, "latency": null, "raw": ""}
+{"idx": 12540, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 2037, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9299999999999999, "latency": null, "raw": ""}
+{"idx": 6072, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 1436, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17355, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 20468, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.74, "latency": null, "raw": ""}
+{"idx": 23608, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19046, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6677, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 10038, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1367, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 18669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 22846, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11700, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.89, "latency": null, "raw": ""}
+{"idx": 21485, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 16100, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9133333333333333, "latency": null, "raw": ""}
+{"idx": 15790, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 9660, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 4316, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8566666666666667, "latency": null, "raw": ""}
+{"idx": 4903, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 2277, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9333333333333333, "latency": null, "raw": ""}
+{"idx": 14643, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": null, "raw": ""}
+{"idx": 20812, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1990, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7635, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1232, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": null, "raw": ""}
+{"idx": 4113, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 1551, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 2285, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.6533333333333333, "latency": null, "raw": ""}
+{"idx": 4116, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.86, "latency": null, "raw": ""}
+{"idx": 21210, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1167, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9233333333333333, "latency": null, "raw": ""}
+{"idx": 26024, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.88, "latency": null, "raw": ""}
+{"idx": 19833, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 5480, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14166, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 21948, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 23952, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 13338, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 21954, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23083, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 25642, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9066666666666666, "latency": null, "raw": ""}
+{"idx": 14233, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2685, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 8605, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.6, "latency": null, "raw": ""}
+{"idx": 8593, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12593, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8666666666666667, "latency": null, "raw": ""}
+{"idx": 13688, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7736, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 8841, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 21182, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13380, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1024, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8833333333333333, "latency": null, "raw": ""}
+{"idx": 363, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.5700000000000001, "latency": null, "raw": ""}
+{"idx": 13054, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": null, "raw": ""}
+{"idx": 3023, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 11242, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11017, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2697, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 1481, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7601, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 3130, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23957, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.5066666666666667, "latency": null, "raw": ""}
+{"idx": 6093, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 24075, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20515, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 5132, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.6266666666666667, "latency": null, "raw": ""}
+{"idx": 3652, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 21022, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 12461, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 10607, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 1825, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 16561, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9433333333333334, "latency": null, "raw": ""}
+{"idx": 1674, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 20816, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 24614, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16117, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.73, "latency": null, "raw": ""}
+{"idx": 5053, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 8689, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8333333333333334, "latency": null, "raw": ""}
+{"idx": 12691, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16234, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 1360, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9299999999999999, "latency": null, "raw": ""}
+{"idx": 21370, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20208, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23274, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8933333333333333, "latency": null, "raw": ""}
+{"idx": 10173, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9333333333333333, "latency": null, "raw": ""}
+{"idx": 17142, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10409, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 24339, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13065, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3564, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2590, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14852, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 581, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11818, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9233333333333333, "latency": null, "raw": ""}
+{"idx": 23615, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23710, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 21153, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 8701, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 14814, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7433333333333334, "latency": null, "raw": ""}
+{"idx": 20153, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3953, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8033333333333333, "latency": null, "raw": ""}
+{"idx": 17082, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 12918, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20689, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 22358, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 9639, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12551, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 10074, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 13834, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 15886, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3541, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14771, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 14485, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7966666666666666, "latency": null, "raw": ""}
+{"idx": 21645, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8266666666666667, "latency": null, "raw": ""}
+{"idx": 9644, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 9198, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3382, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 3453, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 12396, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 12476, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6186, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6680, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18265, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7453, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6983, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7766, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.75, "latency": null, "raw": ""}
+{"idx": 10482, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10811, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 9970, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17106, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 13478, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14471, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12360, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7533333333333333, "latency": null, "raw": ""}
+{"idx": 14184, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 6652, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4060, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 18920, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 18253, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.6366666666666667, "latency": null, "raw": ""}
+{"idx": 10141, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 14474, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9299999999999999, "latency": null, "raw": ""}
+{"idx": 20013, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17653, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.75, "latency": null, "raw": ""}
+{"idx": 10837, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 2579, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 20256, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13800, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 11589, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 908, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18437, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9033333333333333, "latency": null, "raw": ""}
+{"idx": 9081, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 25249, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11486, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.56, "latency": null, "raw": ""}
+{"idx": 19578, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 46, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 15651, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 20844, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 25866, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9233333333333333, "latency": null, "raw": ""}
+{"idx": 16604, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23523, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4801, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9366666666666666, "latency": null, "raw": ""}
+{"idx": 2196, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7533333333333333, "latency": null, "raw": ""}
+{"idx": 4272, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 517, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.94, "latency": null, "raw": ""}
+{"idx": 16125, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12199, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 122, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14572, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8566666666666667, "latency": null, "raw": ""}
+{"idx": 3804, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 25082, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 22113, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 24198, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18161, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": null, "raw": ""}
+{"idx": 20891, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8533333333333333, "latency": null, "raw": ""}
+{"idx": 25169, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 6171, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8633333333333333, "latency": null, "raw": ""}
+{"idx": 17557, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.94, "latency": null, "raw": ""}
+{"idx": 12911, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 24914, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9433333333333334, "latency": null, "raw": ""}
+{"idx": 5368, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 14418, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8233333333333334, "latency": null, "raw": ""}
+{"idx": 6357, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 7989, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 17911, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 20195, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 26191, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 4305, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12114, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3353, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12774, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10944, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16519, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.94, "latency": null, "raw": ""}
+{"idx": 2510, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 5363, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.7133333333333334, "latency": null, "raw": ""}
+{"idx": 3211, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 15087, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8266666666666667, "latency": null, "raw": ""}
+{"idx": 21075, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7832, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.91, "latency": null, "raw": ""}
+{"idx": 13430, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 2190, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4268, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 2751, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19056, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": null, "raw": ""}
+{"idx": 14362, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 17502, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2541, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 10834, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6568, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9166666666666666, "latency": null, "raw": ""}
+{"idx": 15153, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 24806, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 5393, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.63, "latency": null, "raw": ""}
+{"idx": 7749, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16208, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.58, "latency": null, "raw": ""}
+{"idx": 1096, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9366666666666666, "latency": null, "raw": ""}
+{"idx": 10078, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": null, "raw": ""}
+{"idx": 17193, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 25885, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 23908, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13503, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 8558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 23929, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9166666666666666, "latency": null, "raw": ""}
+{"idx": 19933, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16112, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8533333333333333, "latency": null, "raw": ""}
+{"idx": 17715, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11339, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8533333333333333, "latency": null, "raw": ""}
+{"idx": 5597, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.94, "latency": null, "raw": ""}
+{"idx": 1123, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19789, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10350, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 10006, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 2098, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7443, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3201, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1704, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9333333333333333, "latency": null, "raw": ""}
+{"idx": 1423, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6554, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 6638, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.89, "latency": null, "raw": ""}
+{"idx": 18589, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2225, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 16113, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8333333333333334, "latency": null, "raw": ""}
+{"idx": 23930, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 15034, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 22048, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8566666666666667, "latency": null, "raw": ""}
+{"idx": 3118, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 17631, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 20225, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17230, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9066666666666666, "latency": null, "raw": ""}
+{"idx": 759, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19982, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 13558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9133333333333333, "latency": null, "raw": ""}
+{"idx": 10928, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26138, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 25149, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 12272, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 6469, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3700, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 25923, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 1554, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 23181, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17520, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.86, "latency": null, "raw": ""}
+{"idx": 17058, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20660, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16657, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12274, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18666, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 15255, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.6133333333333333, "latency": null, "raw": ""}
+{"idx": 10127, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9333333333333333, "latency": null, "raw": ""}
+{"idx": 11332, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18595, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13390, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 25487, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4662, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 8874, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 25317, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 9528, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 1949, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 5331, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8466666666666667, "latency": null, "raw": ""}
+{"idx": 23287, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 6282, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4061, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 23729, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 15760, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20399, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6516, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.6733333333333333, "latency": null, "raw": ""}
+{"idx": 7823, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26162, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 3883, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26070, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12003, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8933333333333333, "latency": null, "raw": ""}
+{"idx": 2653, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.5233333333333333, "latency": null, "raw": ""}
+{"idx": 22618, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2076, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 5449, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 16818, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 2497, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 5608, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 18489, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9366666666666666, "latency": null, "raw": ""}
+{"idx": 3840, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 22111, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 22084, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 6368, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 13520, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 21050, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 22571, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13929, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.56, "latency": null, "raw": ""}
+{"idx": 14915, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.86, "latency": null, "raw": ""}
+{"idx": 25417, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.65, "latency": null, "raw": ""}
+{"idx": 20108, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6625, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 19502, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 4669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2015, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 6250, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 13856, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 5115, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 1548, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8033333333333333, "latency": null, "raw": ""}
+{"idx": 6632, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 5258, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 4282, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16616, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 8973, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 25054, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11506, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 20448, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4946, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 10926, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 4200, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 1319, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 24840, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20953, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 12187, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 5096, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20745, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11719, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.94, "latency": null, "raw": ""}
+{"idx": 19200, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 8669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 17558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8733333333333333, "latency": null, "raw": ""}
+{"idx": 2375, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 21873, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16727, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 22901, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19974, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 19937, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7236, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11340, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6194, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.6599999999999999, "latency": null, "raw": ""}
+{"idx": 15966, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 2718, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 24279, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 9849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16812, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 7390, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 17648, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9366666666666666, "latency": null, "raw": ""}
+{"idx": 24849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16058, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 2679, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 2102, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10659, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": null, "raw": ""}
+{"idx": 18495, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9566666666666667, "latency": null, "raw": ""}
+{"idx": 12796, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 10914, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 20379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18690, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14621, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 18389, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6222, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 4679, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 212, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17154, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 6845, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 14813, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 866, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7778, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6852, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 15776, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 1161, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 20893, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 7149, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 20900, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8766666666666667, "latency": null, "raw": ""}
+{"idx": 17121, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2737, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11109, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 7698, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.5733333333333333, "latency": null, "raw": ""}
+{"idx": 9293, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 20790, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9433333333333334, "latency": null, "raw": ""}
+{"idx": 10266, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 10656, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 16719, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3267, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3779, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9566666666666667, "latency": null, "raw": ""}
+{"idx": 15591, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11111, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 15252, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 2082, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8966666666666667, "latency": null, "raw": ""}
+{"idx": 20078, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9666666666666667, "latency": null, "raw": ""}
+{"idx": 23058, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9299999999999999, "latency": null, "raw": ""}
+{"idx": 16882, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 10029, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 13203, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 14285, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3938, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 18162, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 169, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8266666666666667, "latency": null, "raw": ""}
+{"idx": 17127, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 975, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 11661, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 15616, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8733333333333333, "latency": null, "raw": ""}
+{"idx": 25571, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 17226, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 1662, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 954, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 3763, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 18220, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8133333333333334, "latency": null, "raw": ""}
+{"idx": 11323, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 6106, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 16737, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 21664, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": null, "raw": ""}
+{"idx": 8733, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 3379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 42339, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 46860, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 29798, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 37494, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44022, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 40185, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 35206, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 40321, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.6533333333333333, "latency": null, "raw": ""}
+{"idx": 33013, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 30366, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 50120, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 38959, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 42912, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.5366666666666666, "latency": null, "raw": ""}
+{"idx": 28944, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 36637, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 33581, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 26410, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 27342, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8633333333333333, "latency": null, "raw": ""}
+{"idx": 47941, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 44817, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 51063, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.77, "latency": null, "raw": ""}
+{"idx": 30754, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 31909, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 31715, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 32627, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39614, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 48261, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 38811, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 42454, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 40880, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.6066666666666667, "latency": null, "raw": ""}
+{"idx": 34346, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 37803, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 40380, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7733333333333333, "latency": null, "raw": ""}
+{"idx": 49251, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 30607, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.8033333333333333, "latency": null, "raw": ""}
+{"idx": 34150, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 47798, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39131, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 47396, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.6633333333333333, "latency": null, "raw": ""}
+{"idx": 35996, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7433333333333333, "latency": null, "raw": ""}
+{"idx": 42760, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6266666666666667, "latency": null, "raw": ""}
+{"idx": 28545, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 36412, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": null, "raw": ""}
+{"idx": 47792, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26753, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.5933333333333333, "latency": null, "raw": ""}
+{"idx": 49854, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 31925, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 28001, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 35222, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6466666666666667, "latency": null, "raw": ""}
+{"idx": 38488, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 34301, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.93, "latency": null, "raw": ""}
+{"idx": 48933, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 27312, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 36255, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 32389, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39082, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 50328, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 30510, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 33228, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 51915, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 32948, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 44921, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 50770, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9266666666666666, "latency": null, "raw": ""}
+{"idx": 52168, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44048, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 45430, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 30983, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 42756, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8333333333333334, "latency": null, "raw": ""}
+{"idx": 45601, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 35095, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8966666666666666, "latency": null, "raw": ""}
+{"idx": 28838, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 42653, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 29764, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 38404, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 40928, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 30698, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 37542, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 50833, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 34093, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 51245, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 32048, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 27283, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 34650, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 27602, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 51325, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9, "latency": null, "raw": ""}
+{"idx": 45255, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26284, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26976, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39929, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9433333333333334, "latency": null, "raw": ""}
+{"idx": 41973, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.64, "latency": null, "raw": ""}
+{"idx": 52031, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7333333333333333, "latency": null, "raw": ""}
+{"idx": 45920, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 52129, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 34634, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 27682, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 29287, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 33102, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 47474, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 31486, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 41112, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.7066666666666667, "latency": null, "raw": ""}
+{"idx": 27244, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 27350, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 30136, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 28352, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.5133333333333333, "latency": null, "raw": ""}
+{"idx": 32883, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 47407, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44757, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 30808, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 48292, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 29665, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 43566, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 51003, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9133333333333333, "latency": null, "raw": ""}
+{"idx": 42664, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 31432, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9233333333333333, "latency": null, "raw": ""}
+{"idx": 40409, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9466666666666667, "latency": null, "raw": ""}
+{"idx": 36418, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 27010, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.5166666666666666, "latency": null, "raw": ""}
+{"idx": 33620, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 46955, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 50853, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 36095, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6066666666666667, "latency": null, "raw": ""}
+{"idx": 51552, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 37172, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 49442, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 48205, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 40193, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 51053, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 51641, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 39004, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.79, "latency": null, "raw": ""}
+{"idx": 47443, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39998, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9233333333333333, "latency": null, "raw": ""}
+{"idx": 38602, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.7466666666666667, "latency": null, "raw": ""}
+{"idx": 47804, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 46780, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 35787, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 45971, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 33578, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44456, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9166666666666666, "latency": null, "raw": ""}
+{"idx": 26661, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6266666666666667, "latency": null, "raw": ""}
+{"idx": 38278, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44741, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6433333333333333, "latency": null, "raw": ""}
+{"idx": 43477, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.6566666666666666, "latency": null, "raw": ""}
+{"idx": 37466, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.55, "latency": null, "raw": ""}
+{"idx": 27906, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 40186, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.63, "latency": null, "raw": ""}
+{"idx": 42252, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9133333333333333, "latency": null, "raw": ""}
+{"idx": 34127, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 26657, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 51123, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 46446, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 46304, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 36016, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.65, "latency": null, "raw": ""}
+{"idx": 50197, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 43385, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39865, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 42738, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9266666666666666, "latency": null, "raw": ""}
+{"idx": 34139, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 37953, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 40080, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.64, "latency": null, "raw": ""}
+{"idx": 28972, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.5033333333333334, "latency": null, "raw": ""}
+{"idx": 32452, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 26795, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 36815, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.93, "latency": null, "raw": ""}
+{"idx": 49497, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44374, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 31697, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 49852, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 28434, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6033333333333333, "latency": null, "raw": ""}
+{"idx": 39955, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 31147, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 33726, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.6666666666666667, "latency": null, "raw": ""}
+{"idx": 44097, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 41588, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 40173, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 28574, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 45276, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 47769, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 41561, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 44197, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 50371, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.6433333333333333, "latency": null, "raw": ""}
+{"idx": 28598, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 39442, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 34611, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 39288, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 50154, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.8766666666666667, "latency": null, "raw": ""}
+{"idx": 40574, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 48911, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 28853, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9333333333333333, "latency": null, "raw": ""}
+{"idx": 27162, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 42769, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.89, "latency": null, "raw": ""}
+{"idx": 27030, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 30667, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26903, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 37224, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 50473, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 40905, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 26620, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.51, "latency": null, "raw": ""}
+{"idx": 42882, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9233333333333333, "latency": null, "raw": ""}
+{"idx": 47780, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 65971, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61059, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59879, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 68068, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 52453, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 69192, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54778, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 52668, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 75586, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63941, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72405, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.69, "latency": null, "raw": ""}
+{"idx": 60162, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 71786, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72972, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58239, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54334, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 69700, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 61620, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68684, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 64052, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9633333333333334, "latency": null, "raw": ""}
+{"idx": 62247, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 67864, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68099, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 68471, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 65256, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63290, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59884, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 70999, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53471, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 65992, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66092, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 76224, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74110, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58246, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61013, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63579, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73390, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 57227, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55770, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 67294, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 67825, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56878, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73046, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61476, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55528, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63438, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63244, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59158, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55863, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 75434, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 57199, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58259, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58168, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58119, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 71025, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74415, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 64344, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54209, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68508, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9433333333333334, "latency": null, "raw": ""}
+{"idx": 70652, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73944, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55090, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 70333, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61886, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72009, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73109, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61120, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 65605, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63166, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72971, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56072, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63311, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58726, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73776, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54776, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74715, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 69973, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 76494, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 77364, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 65922, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73020, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 67345, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53146, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 52463, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68133, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 62730, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54022, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59453, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74133, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72530, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63033, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72736, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66147, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66640, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72603, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 67641, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59753, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74213, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74471, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 57231, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 66060, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 64704, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 66548, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 67586, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66744, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61260, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 57332, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56754, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58738, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 60689, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 60970, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 64202, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 72590, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58759, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55761, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 52512, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58863, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 76748, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58939, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63308, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 62949, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61520, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73281, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 52954, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 76602, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 58221, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53834, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73647, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 64132, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 76430, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53513, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54785, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 52601, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 60257, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74195, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 62585, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74194, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54136, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 71939, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 70139, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 77301, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 70377, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 75900, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55087, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 60104, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 70829, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9566666666666667, "latency": null, "raw": ""}
+{"idx": 65802, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56413, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73620, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53005, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68577, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61039, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 72457, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56041, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74758, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54042, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 67801, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 65541, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 64675, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73648, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53737, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56431, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68429, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 61068, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72751, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74455, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54090, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 72336, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55330, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59719, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 75175, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 77585, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 65292, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 55668, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61101, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 56134, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 54630, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61340, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 62627, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53750, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 76421, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 74318, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66114, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 63533, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 73719, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 66028, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 53048, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 68428, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 71602, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 59431, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 61233, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 75993, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 74202, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 60395, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78307, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 87072, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 80502, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 87787, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 79747, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 81916, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 86956, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78348, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.97, "latency": null, "raw": ""}
+{"idx": 86583, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 82210, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 81991, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 87575, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 84321, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 79032, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 82001, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78188, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 86848, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78776, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 80377, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.8366666666666667, "latency": null, "raw": ""}
+{"idx": 84374, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 87551, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 82473, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 79082, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.7033333333333334, "latency": null, "raw": ""}
+{"idx": 85394, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 83141, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 87032, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 79224, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 79598, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 86280, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 85334, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 80364, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 85495, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9266666666666666, "latency": null, "raw": ""}
+{"idx": 81775, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 80724, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 87595, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 86086, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 85235, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 80214, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 78207, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 81768, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 86114, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 80708, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 85214, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 81796, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 85619, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 81643, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 87355, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 78411, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 81349, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 86894, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 85692, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 85240, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 83945, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 84469, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 85333, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 84939, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 87405, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78001, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 87270, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 86734, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 80478, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 80632, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 78113, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 83295, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 87525, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78572, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 83099, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 78547, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 86777, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 85825, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 78575, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9833333333333333, "latency": null, "raw": ""}
+{"idx": 85133, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 82781, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 85709, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 80808, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 81569, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 83889, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 78017, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 89362, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9533333333333334, "latency": null, "raw": ""}
+{"idx": 88181, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 89763, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.64, "latency": null, "raw": ""}
+{"idx": 89517, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 88072, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.98, "latency": null, "raw": ""}
+{"idx": 87881, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.6433333333333333, "latency": null, "raw": ""}
+{"idx": 87930, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 1.0, "latency": null, "raw": ""}
+{"idx": 89680, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 89716, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 89337, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 89202, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9933333333333333, "latency": null, "raw": ""}
+{"idx": 88050, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 88391, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 89518, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.95, "latency": null, "raw": ""}
+{"idx": 89326, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 89112, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.9966666666666667, "latency": null, "raw": ""}
+{"idx": 91569, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.9866666666666667, "latency": null, "raw": ""}
+{"idx": 90069, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.7166666666666667, "latency": null, "raw": ""}
+{"idx": 91675, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.96, "latency": null, "raw": ""}
+{"idx": 89955, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.9766666666666667, "latency": null, "raw": ""}
+{"idx": 91428, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.8233333333333334, "latency": null, "raw": ""}
+{"idx": 91486, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.7633333333333333, "latency": null, "raw": ""}
+{"idx": 90159, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.9733333333333334, "latency": null, "raw": ""}
+{"idx": 90631, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.8333333333333334, "latency": null, "raw": ""}
+{"idx": 90107, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.6066666666666667, "latency": null, "raw": ""}
+{"idx": 91683, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 91493, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.5966666666666667, "latency": null, "raw": ""}
+{"idx": 91706, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.89, "latency": null, "raw": ""}
+{"idx": 90987, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 89985, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.99, "latency": null, "raw": ""}
+{"idx": 91810, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.81, "latency": null, "raw": ""}
+{"idx": 91821, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.8566666666666667, "latency": null, "raw": ""}
+{"idx": 91814, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.7766666666666666, "latency": null, "raw": ""}
+{"idx": 91815, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.9066666666666666, "latency": null, "raw": ""}
+{"idx": 91818, "split": "test", "truth": 1, "type": "Infiltration", "pred": 0, "conf": 0.8166666666666667, "latency": null, "raw": ""}
+{"idx": 91803, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.7733333333333333, "latency": null, "raw": ""}
+{"idx": 91811, "split": "test", "truth": 1, "type": "Infiltration", "pred": 0, "conf": 0.8133333333333334, "latency": null, "raw": ""}
+{"idx": 91805, "split": "test", "truth": 1, "type": "Infiltration", "pred": 0, "conf": 0.6633333333333333, "latency": null, "raw": ""}

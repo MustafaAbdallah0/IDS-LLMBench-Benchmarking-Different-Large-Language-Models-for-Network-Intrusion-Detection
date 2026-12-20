@@ -1,0 +1,224 @@
+excluded 6 result files matching ['deepseek-r1_7b', 'qwq']
+loaded 76 result files, 67 with >= 1,000 test flows
+
+=== (a) LLM vs baselines, per mode (A = LLM; b = LLM right & baseline wrong, c = reverse) ===
+
+[retrieval] vs knn_k1_vote
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                        20   75    0.0000    0.0000  baseline better
+deepseek-r1_32b                        15   50    0.0000    0.0002  baseline better
+gemma3_12b                             15   31    0.0259    0.2590  no significant difference
+gemma3_1b                               8   13    0.3833    1.0000  no significant difference
+gemma3_27b                              9   10    1.0000    1.0000  no significant difference
+gemma4_26b-a4b                         14    5    0.0636    0.5721  no significant difference
+gpt-oss_120b                           17  112    0.0000    0.0000  baseline better
+gpt-oss_latest                         13  153    0.0000    0.0000  baseline better
+llama3.1_70b-instruct-q4_K_M           17   16    1.0000    1.0000  no significant difference
+llama3.3_70b                           15   12    0.7011    1.0000  no significant difference
+llama4_latest                          15   42    0.0005    0.0064  baseline better
+mistral_latest                          9   14    0.4049    1.0000  no significant difference
+phi4_latest                            15   32    0.0186    0.2049  no significant difference
+qwen2.5_72b                            16   10    0.3269    1.0000  no significant difference
+qwen3.8_27b                            14   12    0.8450    1.0000  no significant difference
+qwen3_1.7b                              8   85    0.0000    0.0000  baseline better
+qwen3_14b                              14   69    0.0000    0.0000  baseline better
+qwen3_30b                              14   21    0.3105    1.0000  no significant difference
+qwen3_32b                              14   63    0.0000    0.0000  baseline better
+qwen3_4b                               11   29    0.0064    0.0778  no significant difference
+qwen3_8b                                9   26    0.0060    0.0778  no significant difference
+
+[retrieval] vs random_forest_full
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                         4   90    0.0000    0.0000  baseline better
+deepseek-r1_32b                         4   70    0.0000    0.0000  baseline better
+gemma3_12b                              8   55    0.0000    0.0000  baseline better
+gemma3_1b                               6   42    0.0000    0.0000  baseline better
+gemma3_27b                              7   39    0.0000    0.0000  baseline better
+gemma4_26b-a4b                          8   30    0.0005    0.0005  baseline better
+gpt-oss_120b                            7  133    0.0000    0.0000  baseline better
+gpt-oss_latest                          5  176    0.0000    0.0000  baseline better
+llama3.1_70b-instruct-q4_K_M            7   37    0.0000    0.0000  baseline better
+llama3.3_70b                            7   35    0.0000    0.0000  baseline better
+llama4_latest                           6   64    0.0000    0.0000  baseline better
+mistral_latest                          7   43    0.0000    0.0000  baseline better
+phi4_latest                             7   55    0.0000    0.0000  baseline better
+qwen2.5_72b                             8   33    0.0001    0.0002  baseline better
+qwen3.8_27b                             7   36    0.0000    0.0000  baseline better
+qwen3_1.7b                              4  112    0.0000    0.0000  baseline better
+qwen3_14b                               5   91    0.0000    0.0000  baseline better
+qwen3_30b                               7   45    0.0000    0.0000  baseline better
+qwen3_32b                               3   83    0.0000    0.0000  baseline better
+qwen3_4b                                8   57    0.0000    0.0000  baseline better
+qwen3_8b                                5   53    0.0000    0.0000  baseline better
+
+[fewshot] vs knn_k1_vote
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                        26  304    0.0000    0.0000  baseline better
+deepseek-r1_32b                        23  286    0.0000    0.0000  baseline better
+gemma3_12b                             27  197    0.0000    0.0000  baseline better
+gemma3_1b                              23  481    0.0000    0.0000  baseline better
+gemma3_27b                             24  292    0.0000    0.0000  baseline better
+gemma4_26b-a4b                         28  253    0.0000    0.0000  baseline better
+gpt-oss_120b                           20  271    0.0000    0.0000  baseline better
+gpt-oss_latest                         23  333    0.0000    0.0000  baseline better
+llama3.1_70b-instruct-q4_K_M           29  201    0.0000    0.0000  baseline better
+llama3.3_70b                           30  186    0.0000    0.0000  baseline better
+llama4_latest                          29  254    0.0000    0.0000  baseline better
+mistral_latest                         23  430    0.0000    0.0000  baseline better
+phi4_latest                            23  265    0.0000    0.0000  baseline better
+qwen2.5_72b                            30  149    0.0000    0.0000  baseline better
+qwen3.8_27b                            27  301    0.0000    0.0000  baseline better
+qwen3_1.7b                             21  451    0.0000    0.0000  baseline better
+qwen3_14b                              24  362    0.0000    0.0000  baseline better
+qwen3_30b                              26  347    0.0000    0.0000  baseline better
+qwen3_32b                              24  299    0.0000    0.0000  baseline better
+qwen3_4b                               23  398    0.0000    0.0000  baseline better
+qwen3_8b                               23  395    0.0000    0.0000  baseline better
+
+[fewshot] vs random_forest_full
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                         5  314    0.0000    0.0000  baseline better
+deepseek-r1_32b                         5  299    0.0000    0.0000  baseline better
+gemma3_12b                              5  206    0.0000    0.0000  baseline better
+gemma3_1b                               5  494    0.0000    0.0000  baseline better
+gemma3_27b                              5  304    0.0000    0.0000  baseline better
+gemma4_26b-a4b                          9  265    0.0000    0.0000  baseline better
+gpt-oss_120b                            6  288    0.0000    0.0000  baseline better
+gpt-oss_latest                          8  349    0.0000    0.0000  baseline better
+llama3.1_70b-instruct-q4_K_M            5  208    0.0000    0.0000  baseline better
+llama3.3_70b                            5  192    0.0000    0.0000  baseline better
+llama4_latest                           5  261    0.0000    0.0000  baseline better
+mistral_latest                          5  443    0.0000    0.0000  baseline better
+phi4_latest                             8  281    0.0000    0.0000  baseline better
+qwen2.5_72b                             5  155    0.0000    0.0000  baseline better
+qwen3.8_27b                             9  314    0.0000    0.0000  baseline better
+qwen3_1.7b                              7  468    0.0000    0.0000  baseline better
+qwen3_14b                               5  374    0.0000    0.0000  baseline better
+qwen3_30b                               4  356    0.0000    0.0000  baseline better
+qwen3_32b                               5  311    0.0000    0.0000  baseline better
+qwen3_4b                                5  411    0.0000    0.0000  baseline better
+qwen3_8b                                5  408    0.0000    0.0000  baseline better
+
+[zeroshot] vs knn_k1_vote
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                        24  303    0.0000    0.0000  baseline better
+deepseek-r1_32b                        23  346    0.0000    0.0000  baseline better
+gemma3_12b                             24  478    0.0000    0.0000  baseline better
+gemma3_1b                              17  491    0.0000    0.0000  baseline better
+gemma3_27b                             20  257    0.0000    0.0000  baseline better
+gemma4_26b-a4b                         21  400    0.0000    0.0000  baseline better
+gpt-oss_120b                           21  370    0.0000    0.0000  baseline better
+gpt-oss_latest                         22  347    0.0000    0.0000  baseline better
+llama3.1_70b-instruct-q4_K_M           20  480    0.0000    0.0000  baseline better
+llama3.3_70b                           18  379    0.0000    0.0000  baseline better
+llama4_latest                          20  350    0.0000    0.0000  baseline better
+mistral_latest                         20  486    0.0000    0.0000  baseline better
+phi4_latest                            21  248    0.0000    0.0000  baseline better
+qwen2.5_72b                            22  186    0.0000    0.0000  baseline better
+qwen3.8_27b                            21  336    0.0000    0.0000  baseline better
+qwen3_1.7b                             18  474    0.0000    0.0000  baseline better
+qwen3_14b                              25  402    0.0000    0.0000  baseline better
+qwen3_30b                              24  323    0.0000    0.0000  baseline better
+qwen3_32b                              23  354    0.0000    0.0000  baseline better
+qwen3_4b                               20  393    0.0000    0.0000  baseline better
+qwen3_8b                               23  428    0.0000    0.0000  baseline better
+
+[zeroshot] vs random_forest_full
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                         7  317    0.0000    0.0000  baseline better
+deepseek-r1_32b                         5  359    0.0000    0.0000  baseline better
+gemma3_12b                              6  491    0.0000    0.0000  baseline better
+gemma3_1b                               7  512    0.0000    0.0000  baseline better
+gemma3_27b                              5  273    0.0000    0.0000  baseline better
+gemma4_26b-a4b                          7  417    0.0000    0.0000  baseline better
+gpt-oss_120b                            6  386    0.0000    0.0000  baseline better
+gpt-oss_latest                         10  366    0.0000    0.0000  baseline better
+llama3.1_70b-instruct-q4_K_M            7  498    0.0000    0.0000  baseline better
+llama3.3_70b                            7  399    0.0000    0.0000  baseline better
+llama4_latest                           3  364    0.0000    0.0000  baseline better
+mistral_latest                          7  504    0.0000    0.0000  baseline better
+phi4_latest                             6  264    0.0000    0.0000  baseline better
+qwen2.5_72b                             4  199    0.0000    0.0000  baseline better
+qwen3.8_27b                             3  349    0.0000    0.0000  baseline better
+qwen3_1.7b                              4  491    0.0000    0.0000  baseline better
+qwen3_14b                               5  413    0.0000    0.0000  baseline better
+qwen3_30b                               5  335    0.0000    0.0000  baseline better
+qwen3_32b                               5  367    0.0000    0.0000  baseline better
+qwen3_4b                                5  409    0.0000    0.0000  baseline better
+qwen3_8b                                5  441    0.0000    0.0000  baseline better
+
+=== (b) mode vs mode for the same model (A = first mode) ===
+
+fewshot vs zeroshot
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                       116  115    1.0000    1.0000  no significant difference
+deepseek-r1_32b                       155   95    0.0002    0.0025  fewshot better
+gemma3_12b                            411  127    0.0000    0.0000  fewshot better
+gemma3_1b                             504  488    0.6339    1.0000  no significant difference
+gemma3_27b                            191  222    0.1398    0.9786  no significant difference
+gemma4_26b-a4b                        242   88    0.0000    0.0000  fewshot better
+gpt-oss_120b                          176   78    0.0000    0.0000  fewshot better
+gpt-oss_latest                        129  114    0.3692    1.0000  no significant difference
+llama3.1_70b-instruct-q4_K_M          415  127    0.0000    0.0000  fewshot better
+llama3.3_70b                          304   99    0.0000    0.0000  fewshot better
+llama4_latest                         322  217    0.0000    0.0001  fewshot better
+mistral_latest                        509  450    0.0610    0.5492  no significant difference
+phi4_latest                           152  167    0.4332    1.0000  no significant difference
+qwen2.5_72b                           132   87    0.0029    0.0315  fewshot better
+qwen3.8_27b                            86   45    0.0004    0.0052  fewshot better
+qwen3_1.7b                            348  322    0.3341    1.0000  no significant difference
+qwen3_14b                              72   33    0.0002    0.0025  fewshot better
+qwen3_30b                              73   95    0.1049    0.8393  no significant difference
+qwen3_32b                              77   21    0.0000    0.0000  fewshot better
+qwen3_4b                               74   76    0.9350    1.0000  no significant difference
+qwen3_8b                              100   67    0.0130    0.1304  no significant difference
+
+retrieval vs fewshot
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                       256   33    0.0000    0.0000  retrieval better
+deepseek-r1_32b                       256   28    0.0000    0.0000  retrieval better
+gemma3_12b                            181   27    0.0000    0.0000  retrieval better
+gemma3_1b                             476   23    0.0000    0.0000  retrieval better
+gemma3_27b                            284   17    0.0000    0.0000  retrieval better
+gemma4_26b-a4b                        251   17    0.0000    0.0000  retrieval better
+gpt-oss_120b                          208   52    0.0000    0.0000  retrieval better
+gpt-oss_latest                        231   61    0.0000    0.0000  retrieval better
+llama3.1_70b-instruct-q4_K_M          200   27    0.0000    0.0000  retrieval better
+llama3.3_70b                          183   24    0.0000    0.0000  retrieval better
+llama4_latest                         225   27    0.0000    0.0000  retrieval better
+mistral_latest                        430   28    0.0000    0.0000  retrieval better
+phi4_latest                           252   27    0.0000    0.0000  retrieval better
+qwen2.5_72b                           150   25    0.0000    0.0000  retrieval better
+qwen3.8_27b                           294   18    0.0000    0.0000  retrieval better
+qwen3_1.7b                            419   66    0.0000    0.0000  retrieval better
+qwen3_14b                             298   15    0.0000    0.0000  retrieval better
+qwen3_30b                             336   22    0.0000    0.0000  retrieval better
+qwen3_32b                             240   14    0.0000    0.0000  retrieval better
+qwen3_4b                              376   19    0.0000    0.0000  retrieval better
+qwen3_8b                              371   16    0.0000    0.0000  retrieval better
+
+retrieval vs zeroshot
+model                                   b    c         p    p_holm  verdict
+deepseek-r1_14b                       262   38    0.0000    0.0000  retrieval better
+deepseek-r1_32b                       313   25    0.0000    0.0000  retrieval better
+gemma3_12b                            469   31    0.0000    0.0000  retrieval better
+gemma3_1b                             491   22    0.0000    0.0000  retrieval better
+gemma3_27b                            259   23    0.0000    0.0000  retrieval better
+gemma4_26b-a4b                        401   13    0.0000    0.0000  retrieval better
+gpt-oss_120b                          277   23    0.0000    0.0000  retrieval better
+gpt-oss_latest                        233   48    0.0000    0.0000  retrieval better
+llama3.1_70b-instruct-q4_K_M          474   13    0.0000    0.0000  retrieval better
+llama3.3_70b                          378   14    0.0000    0.0000  retrieval better
+llama4_latest                         347   44    0.0000    0.0000  retrieval better
+mistral_latest                        481   20    0.0000    0.0000  retrieval better
+phi4_latest                           241   31    0.0000    0.0000  retrieval better
+qwen2.5_72b                           188   18    0.0000    0.0000  retrieval better
+qwen3.8_27b                           333   16    0.0000    0.0000  retrieval better
+qwen3_1.7b                            404   25    0.0000    0.0000  retrieval better
+qwen3_14b                             334   12    0.0000    0.0000  retrieval better
+qwen3_30b                             311   19    0.0000    0.0000  retrieval better
+qwen3_32b                             293   11    0.0000    0.0000  retrieval better
+qwen3_4b                              374   19    0.0000    0.0000  retrieval better
+qwen3_8b                              408   20    0.0000    0.0000  retrieval better
+
+saved mcnemar_1009.csv

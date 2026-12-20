@@ -1,0 +1,228 @@
+{"idx": 4200, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.61, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12796, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.95, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 14362, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.72, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 22846, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.75, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 23908, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.3, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 975, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.73, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16117, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.9, "latency": 4.48, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 25866, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.76, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 7736, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.63, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 7453, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.27, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12272, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.1, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12551, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.49, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 19974, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.04, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 14621, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.54, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 8689, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.39, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16812, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.18, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 24279, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.2, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 17674, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 7522, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.15, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10607, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.55, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 18495, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.49, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12199, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 5132, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8, "latency": 3.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.8}"}
+{"idx": 2196, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.55, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 22111, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 1228, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.86, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 18529, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.66, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 4538, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.27, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 11918, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.17, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 21383, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.61, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 5608, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.29, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 6106, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.32, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10029, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.75, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 18920, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.13, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 25961, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.68, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 1990, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.19, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16033, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 23287, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.17, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 17648, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.18, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12165, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.8, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16561, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.63, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2225, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.21, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 20399, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.81, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 11339, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.17, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 3564, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 122, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.22, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10928, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.65, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16657, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.87, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 20900, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.73, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 4808, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.17, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 18389, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.65, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 8669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.19, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 17230, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.7, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 6680, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.12, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 866, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.57, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16727, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.56, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 8733, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.79, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 11486, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.68, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 17226, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.54, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 3700, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.89, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 14078, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": 3.82, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.85}"}
+{"idx": 19862, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.21, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 21182, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.75, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 15405, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.17, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10127, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.5, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 664, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.73, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 24339, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.65, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 13688, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.81, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 3541, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.83, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 6368, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.04, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 6652, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.52, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 3023, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.56, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 17154, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.26, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 25417, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.9, "latency": 5.06, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 8874, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.03, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 18265, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.7, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 13430, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.75, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 4679, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.7, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 25923, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.76, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 14915, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.02, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 15255, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.38, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12041, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.8, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 24849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.82, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 11323, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.3, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16818, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.29, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16719, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.79, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 21022, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.87, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 7635, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.67, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 17520, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.43, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 11332, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 20379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.69, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 19390, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.73, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10266, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.09, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 9227, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.78, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 18669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.9, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2590, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.76, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 22137, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.33, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2697, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.58, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10811, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.9, "latency": 3.63, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 5115, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.82, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 17106, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.06, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 3353, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.75, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 24840, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.56, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.13, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 20812, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 5368, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.77, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2573, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.43, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12114, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.79, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 15252, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.33, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 7559, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.73, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 13800, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.59, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 517, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.86, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 6554, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.58, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.12, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 23930, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.55, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 21664, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 2.92, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 19046, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.09, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 14418, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.52, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10837, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.14, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 9849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.79, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 21485, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.29, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2285, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.07, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 6469, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.67, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 18489, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.92, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 20816, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.31, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2685, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.28, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 20515, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.77, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 19982, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.24, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 20790, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.57, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 25467, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.56, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 11719, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.1, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 15087, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.55, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2579, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.28, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 14814, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.85, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 25885, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.94, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 23710, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.24, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 23615, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.7, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 23442, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.63, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 9660, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.59, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 10074, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.83, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 2510, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.53, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12187, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.76, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 3453, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.3, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 1423, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 3.79, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 25642, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.63, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 285, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 5.11, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 16208, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.8, "latency": 3.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.8}"}
+{"idx": 16882, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.05, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 12396, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.04, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 363, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.9, "latency": 4.88, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85235, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 5.16, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 81569, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 4.0, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 81775, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.86, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 86734, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.03, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 84469, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 4.08, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 87072, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.42, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 87525, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 4.12, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 87575, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 4.39, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85214, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.69, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 83295, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.91, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85709, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 6.34, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78113, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.85, "latency": 3.72, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.85}"}
+{"idx": 87270, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.6, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85692, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.91, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 82001, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.61, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78188, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.35, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 80632, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.9, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78411, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 4.11, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 81349, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.98, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 83945, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.15, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 83099, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.72, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 83889, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.15, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 87787, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.63, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85495, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.1, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 80214, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.13, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 86086, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.12, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 86280, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.16, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 78348, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.12, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 85619, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.16, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 86583, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.16, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 87355, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.17, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 78207, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.6, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 81991, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.74, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85334, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.12, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 81643, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.85, "latency": 3.76, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.85}"}
+{"idx": 78776, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 4.11, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85240, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 2.0, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 80708, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.16, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78575, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.08, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 81796, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.16, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 84321, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.73, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 86114, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.13, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 78017, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.13, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 81916, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.14, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 79224, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.61, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85394, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.12, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 80377, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.61, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 81768, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.15, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 80724, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.14, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 82210, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.07, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 80364, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 2.62, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78001, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.15, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 87595, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 1.16, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 79598, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.76, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78307, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.07, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 86894, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 75.03, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 87032, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 97.7, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 79747, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 4.91, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 80478, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.54, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 87405, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 4.14, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78547, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.14, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 79082, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 3.57, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 80808, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.65, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 82781, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.72, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 84939, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.15, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 83141, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.08, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 86848, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.15, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85825, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.07, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 79032, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 1.63, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 82473, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 1.11, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 80502, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 3.68, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 78572, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 49.51, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85333, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.9, "latency": 99.68, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.9}"}
+{"idx": 87551, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 7.23, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 86956, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 7.29, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 86777, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 51.35, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}
+{"idx": 85133, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 51.32, "raw": "{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 84374, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.9, "latency": 7.7, "raw": "{\"label\": \"BENIGN\", \"confidence\": 0.9}"}

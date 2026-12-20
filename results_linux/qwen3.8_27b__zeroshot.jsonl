@@ -1,0 +1,1009 @@
+{"idx": 2098, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.01, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 19046, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 14.97, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 66548, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 26.79, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 16058, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 30.79, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 52031, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 32.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 6983, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 47.08, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 9227, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 44.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 67345, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 39.06, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 13503, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 17.35, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 6527, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 25.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 20893, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 54.49, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 73719, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 37.9, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 50853, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 30.89, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 10266, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 20.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 11506, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 23.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 68428, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 35.97, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 72972, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.68, "latency": 35.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 8669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 17.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 66744, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.55, "latency": 41.83, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.55}"}
+{"idx": 2685, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 24.26, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 15616, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 25.59, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 27350, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.82, "latency": 21.96, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 19597, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 27.08, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 4282, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 15.65, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 32627, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 27.37, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 54785, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 28.21, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 51641, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 29.34, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 6625, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 26.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 23908, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 22.03, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 2679, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 30.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 13430, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 37.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 74202, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 30.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 9304, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 30.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 58246, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 32.92, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 4538, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 42.23, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 68099, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 41.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 3804, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 39.51, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 23287, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 99.51, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 69700, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.78, "latency": 123.01, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 52453, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 148.56, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 87595, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 66.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 10656, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": 45.78, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.85}"}
+{"idx": 6412, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 51.82, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 91683, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.72, "latency": 42.71, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 51.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 18437, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 39.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 7443, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 58.91, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 3382, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 92.21, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 10944, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 84.73, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 82781, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 192.73, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 32048, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.78, "latency": 198.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 15760, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 163.26, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 45971, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.68, "latency": 114.41, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 23957, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 44.39, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 72457, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 52.03, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 1949, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 40.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 21210, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 56.4, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 30754, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.92, "latency": 35.07, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 34150, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 40.81, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 22571, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 30.43, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 6638, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 56.47, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 76494, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 53.45, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 6516, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 28.78, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 91811, "split": "test", "truth": 1, "type": "Infiltration", "pred": 0, "conf": 0.62, "latency": 50.53, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 26661, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 56.95, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 71786, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 36.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 16113, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 40.93, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 72736, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.65, "latency": 53.12, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.65}"}
+{"idx": 15591, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 42.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 18265, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 48.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 4808, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 55.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 84939, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 60.86, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 17674, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 73.96, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 19974, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 44.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 30510, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 46.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 68508, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 54.88, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 13558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 50.44, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 3840, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.88, "latency": 50.56, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.88}"}
+{"idx": 6093, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 30.74, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 83141, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 61.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 55528, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 50.99, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 62585, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 37.87, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 90159, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.68, "latency": 37.7, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 85214, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 51.17, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 14418, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 49.78, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 975, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 41.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 1232, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 61.41, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 6357, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 31.63, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 11109, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 49.73, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 36418, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 28.11, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 54630, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 55.81, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 14915, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 42.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 26191, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 44.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 47780, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 33.81, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 5115, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 30.31, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 20399, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 22.97, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 23710, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 23.27, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 74133, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 33.48, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 66640, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 50.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 28352, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 42.19, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 1228, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 12.92, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 24552, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.87, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 26009, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 16.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 9608, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 17.78, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 23474, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 15.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 2273, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 12.74, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 25343, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 18.44, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 14247, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 14.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 20275, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 24.97, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 16033, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 19.29, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 19783, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 38.49, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 17049, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 31.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 11918, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 20.2, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 7522, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 18.68, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 5181, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 30.22, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 5695, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 25.39, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 17243, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 22.43, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 22137, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 19.28, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 6746, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 32.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 11404, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.93, "latency": 13.42, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.93}"}
+{"idx": 664, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 15.18, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 12449, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 24.95, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 24385, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 21.22, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 12131, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 17.17, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 15405, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 38.55, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 22706, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 29.2, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 15479, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 27.06, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 18606, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 23.76, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 13614, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 18.2, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 19628, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 14.56, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 12874, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 22.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 4583, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 23.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 7559, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 11.92, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 12273, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 22.17, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 19862, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": 20.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.85}"}
+{"idx": 2702, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 27.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 21464, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 18.51, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 11742, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 24.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 17044, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 13.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 23442, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 28.76, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 19390, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.02, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 10072, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 26.48, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 25961, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 15.93, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 17562, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 10.83, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 20934, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 24.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 9669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 35.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 18529, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 20.75, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 20593, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 30.56, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 25467, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 10579, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 29.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 17367, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 15.42, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 19102, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 37.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 285, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 36.74, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 21383, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 27.91, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 2573, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 20.88, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 5848, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 23395, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 13.15, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 10258, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.52, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 13575, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 30.67, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 14078, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 23.59, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 23884, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 18.92, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 11796, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 27.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 6064, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 18.87, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 20143, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 20.04, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 8340, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 15.57, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 14351, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 24.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 16396, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 18.56, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 12165, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 18.35, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 12041, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 25.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 26006, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 21.75, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 12540, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 16.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 2037, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 21.05, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 6072, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 17.05, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 17355, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 15.52, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 1436, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 22.79, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 20468, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 22.02, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 23608, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.85, "latency": 20.09, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 6677, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 22.9, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 1367, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 17.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 18669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 13.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 10038, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 30.59, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 11700, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 17.76, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 22846, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 29.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 21485, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 23.25, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 15790, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 17.58, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 16100, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 25.86, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 9660, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 17.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 4903, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 13.7, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 4316, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 19.94, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 14643, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 20.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 1990, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 9.78, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 2277, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 29.34, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 20812, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 25.36, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 7635, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 11.47, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 4113, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 15.07, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 1551, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 21.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2285, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 19.49, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 1167, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 10.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 4116, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 22.72, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 19833, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 14.71, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 26024, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.65, "latency": 23.09, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.65}"}
+{"idx": 5480, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.93, "latency": 14.52, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.93}"}
+{"idx": 558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 14.12, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 14166, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 20.18, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 21948, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 16.28, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 23952, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 15.8, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 13338, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 11.67, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 21954, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 20.93, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 23083, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 19.51, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 14233, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 19.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 25642, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 26.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 8593, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 17.41, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 8605, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 26.94, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 12593, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 14.91, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 13688, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 12.95, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 7736, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 19.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 21182, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 13.78, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 13380, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 14.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 8841, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 27.04, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 1024, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 19.69, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 13054, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 19.88, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 363, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 30.75, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 3023, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 20.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 11242, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 21.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 11017, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 24.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2697, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 19.08, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 1481, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 19.57, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 7601, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 16.25, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 3130, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 17.41, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 20515, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 12.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 24075, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 21.38, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 3652, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 14.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 5132, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.43, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 21022, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 17.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 12461, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 14.93, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 10607, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 12.87, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 1825, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 18.11, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 16561, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 20.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 1674, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 17.57, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 20816, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 19.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 24614, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 17.07, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 16117, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 33.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 5053, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 34.04, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 12691, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 27.84, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 8689, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 35.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 16234, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 19.03, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 1360, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 20.39, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 21370, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.93, "latency": 16.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.93}"}
+{"idx": 20208, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 14.81, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 23274, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 19.72, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 10173, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 17.55, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 17142, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.55, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 10409, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 16.21, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 24339, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 15.33, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 13065, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 3564, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 10.82, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 2590, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.85, "latency": 19.42, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.85}"}
+{"idx": 14852, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 16.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 581, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 11.17, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 23615, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 13.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 11818, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 23.49, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 21153, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 25.28, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 8701, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 28.74, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 20153, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 17.51, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 14814, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 28.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 3953, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 22.67, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 12918, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 12.44, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 17082, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 19.15, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 22358, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 24.69, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 20689, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 37.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 9639, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 30.22, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 12551, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.85, "latency": 24.7, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 10074, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 27.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 15886, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 16.84, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 3541, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 17.39, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 13834, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 30.19, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 14485, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 17.33, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 14771, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 24.73, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 21645, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 19.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 9644, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 33.03, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 9198, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 34.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 3453, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 35.74, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 12396, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 32.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 12476, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 21.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 6186, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 23.06, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 6680, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 23.07, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 7453, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 20.19, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 10482, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 12.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 7766, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 19.36, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 10811, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 25.43, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 9970, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 29.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 17106, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 29.47, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 13478, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 26.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 14471, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 19.22, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 14184, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 10.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 12360, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 21.32, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 6652, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 13.34, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 4060, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 19.8, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 18920, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 22.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 10141, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 22.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 14474, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 18.19, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 18253, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 31.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 20013, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 19.26, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 17653, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 16.65, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 2579, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 18.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 10837, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 24.35, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 20256, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 16.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 11589, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 20.51, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 13800, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 27.53, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 20849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.93, "latency": 29.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.93}"}
+{"idx": 908, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 26.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 25249, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 29.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 9081, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 39.8, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 11486, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 32.3, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 19578, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 30.1, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 15651, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 22.41, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 46, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 28.55, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 20844, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 34.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 25866, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 38.01, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 16604, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 30.41, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 23523, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 36.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 4801, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 31.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2196, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 32.67, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 4272, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 34.71, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 16125, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 20.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 517, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 27.0, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 12199, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 25.97, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 122, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 19.68, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 25082, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 25.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 14572, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 34.84, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 22113, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 28.72, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 24198, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 27.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 18161, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 22.25, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 20891, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 18.08, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 25169, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 17.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 6171, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 18.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 17557, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 24.81, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 12911, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 22.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 24914, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 21.37, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 5368, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 19.94, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 7989, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 18.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 17911, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 20.78, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 4305, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 18.33, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 12114, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 16.48, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 20195, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 32.7, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 3353, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 19.12, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 12774, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 15.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 16519, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.99, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 2510, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 23.97, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 5363, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 23.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 21075, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 3211, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 34.48, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 15087, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 28.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 7832, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 25.43, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2190, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 18.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 4268, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 16.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 2751, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 27.05, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 19056, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 30.07, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 14362, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 24.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 17502, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 32.3, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2541, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 30.66, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 10834, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.88, "latency": 23.98, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.88}"}
+{"idx": 6568, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 28.83, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 15153, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 23.46, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 24806, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 34.68, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 7749, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 26.58, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 5393, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 39.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 16208, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 31.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 10078, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 23.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 1096, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 35.21, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 25885, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 35.3, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 8558, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 27.27, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 17193, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 46.63, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 23929, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 35.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 19933, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.88, "latency": 28.41, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.88}"}
+{"idx": 17715, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 16112, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 25.36, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 11339, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 28.97, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 1123, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 16.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 5597, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.68, "latency": 24.63, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 19789, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 13.18, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 10350, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 19.64, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 10006, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 18.47, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 1423, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 19.54, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 3201, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 33.22, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 1704, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 30.84, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 6554, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 28.79, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 18589, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 40.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 23930, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 28.71, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 2225, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 38.19, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 15034, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.93, "latency": 33.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.93}"}
+{"idx": 3118, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 28.15, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 22048, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 42.52, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 17631, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 33.02, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 20225, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 37.94, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 759, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 26.38, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 17230, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 38.78, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 19982, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 32.34, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 10928, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 28.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 26138, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 31.74, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 6469, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 18.19, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 25149, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 40.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 25923, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 21.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 12272, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 48.04, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 3700, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 32.35, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 23181, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 18.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 1554, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 35.06, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 17520, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 22.65, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 20660, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 13.04, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 17058, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.93, "latency": 27.47, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.93}"}
+{"idx": 12274, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 15.41, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 16657, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 30.62, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 15255, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 20.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 18666, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 29.87, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 10127, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 20.69, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 11332, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 19.06, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 13390, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 15.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 18595, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 26.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 4662, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 19.73, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 25487, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 27.4, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 8874, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 22.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 25317, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 22.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 6282, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 18.05, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 5331, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 26.34, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 9528, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 38.39, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 4061, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 26.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 23729, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 16.02, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 26162, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 27.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 3883, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 26.47, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 7823, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 38.48, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 26070, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 26.81, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 12003, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 29.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 22618, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 19.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 2653, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 31.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 5449, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 2076, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 32.75, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 16818, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 33.88, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 2497, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.74, "latency": 29.08, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.74}"}
+{"idx": 5608, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 20.67, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 18489, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 24.74, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 22111, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 25.59, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 22084, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 20.39, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 6368, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 18.9, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 13520, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 15.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 21050, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 12.96, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 13929, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 22.93, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 25417, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 27.01, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 19502, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 16.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 20108, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 23.28, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 4669, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 11.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 2015, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 18.5, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 6250, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 17.3, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 1548, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 26.1, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 13856, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 38.5, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 6632, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 33.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 16616, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 20.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 5258, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 36.5, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 8973, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 17.81, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 25054, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 17.92, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 20448, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 19.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 4946, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.93, "latency": 21.27, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.93}"}
+{"idx": 10926, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 20.28, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 4200, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 22.74, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 1319, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 24.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 24840, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 23.3, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 20953, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 19.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 12187, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 27.79, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 11719, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 20.04, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 20745, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 27.66, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 5096, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 39.95, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 19200, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 25.51, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 17558, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 31.65, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 2375, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 28.15, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 21873, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 25.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 16727, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 22.05, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 19937, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 17.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 7236, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 14.9, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 22901, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 36.21, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 11340, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 25.98, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 6194, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 31.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 15966, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 32.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2718, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 25.93, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 9849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 25.29, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 24279, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 39.46, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 16812, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 27.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 7390, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 32.73, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 24849, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 21.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 17648, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 37.93, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 2102, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 28.12, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 18495, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 18.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 10659, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 27.97, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 12796, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.82, "latency": 25.79, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 20379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 14.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 10914, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.78, "latency": 23.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 18690, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 24.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 14621, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 18.86, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 18389, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 14.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 6222, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 22.79, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 212, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 13.29, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 4679, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 20.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 17154, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 24.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 6845, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.78, "latency": 20.7, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 14813, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.7, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 866, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 21.19, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 7778, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 17.65, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 6852, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 15776, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 19.96, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 1161, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 20.74, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 7149, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 17.95, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 17121, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 19.75, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 20900, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 27.59, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2737, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 23.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 7698, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.65, "latency": 27.08, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.65}"}
+{"idx": 9293, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 25.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 16719, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 14.18, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 20790, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 37.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 3779, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 20.6, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 3267, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 36.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 11111, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 35.35, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 15252, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 26.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 2082, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 29.43, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 20078, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 26.34, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 10029, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.92, "latency": 22.32, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.92}"}
+{"idx": 13203, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 22.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 16882, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 35.82, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 23058, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.62, "latency": 42.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 14285, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 22.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 3938, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 28.05, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 18162, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.92, "latency": 25.57, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 17127, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 18.18, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 169, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 27.99, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 11661, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 22.45, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 25571, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 20.26, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 17226, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.33, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 1662, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.62, "latency": 26.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 954, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 28.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 3763, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 25.56, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 18220, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.82, "latency": 25.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 11323, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.72, "latency": 31.9, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 16737, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 19.31, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 6106, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.68, "latency": 32.12, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 21664, "split": "test", "truth": 0, "type": "Normal", "pred": 1, "conf": 0.72, "latency": 21.19, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 8733, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.95, "latency": 18.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.95}"}
+{"idx": 3379, "split": "test", "truth": 0, "type": "Normal", "pred": 0, "conf": 0.97, "latency": 15.04, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.97}"}
+{"idx": 42339, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 25.52, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 46860, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 29798, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 32.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 44022, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 25.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 37494, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 38.71, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 40185, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 29.23, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 35206, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 34.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 30366, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 34.77, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 33013, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 43.5, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 40321, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 53.45, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 38959, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 20.56, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 50120, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 42.29, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 28944, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.78, "latency": 20.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 36637, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.92, "latency": 19.15, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 42912, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 35.66, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 33581, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 18.26, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 27342, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 11.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 26410, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 29.93, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 47941, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 26.05, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 51063, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 16.3, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 44817, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 31909, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 30.22, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 31715, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 39614, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 19.44, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 48261, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 19.5, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 38811, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 24.33, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 40880, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 16.4, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 42454, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 24.85, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 34346, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 17.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 37803, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 12.8, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 40380, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 21.39, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 49251, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 19.66, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 30607, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 19.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 47798, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 23.8, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 39131, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 20.41, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 47396, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 22.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 35996, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 19.31, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 42760, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 26.8, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 28545, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 25.17, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 36412, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.78, "latency": 19.48, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 47792, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.92, "latency": 16.25, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 49854, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.68, "latency": 16.39, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 26753, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 29.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 31925, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 28.89, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 35222, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 61.31, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 38488, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 66.48, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 28001, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 83.31, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 34301, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 65.79, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 48933, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 33.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 36255, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 39.81, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 27312, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 50.32, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 39082, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.78, "latency": 31.47, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 32389, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 44.26, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 50328, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 34.62, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 33228, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 41.21, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 32948, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 32.15, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 51915, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 39.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 44921, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 27.29, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 52168, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 13.56, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 50770, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 19.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 44048, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 21.92, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 30983, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 23.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 42756, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 20.49, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 45601, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 14.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 45430, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 41.07, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 35095, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.78, "latency": 13.65, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 28838, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 15.87, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 42653, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.92, "latency": 17.16, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 29764, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 18.84, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 38404, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 27.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 30698, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 26.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 40928, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 37.35, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 37542, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 47.86, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 50833, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 39.35, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 34093, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 50.03, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 34650, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.95, "latency": 22.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.95}"}
+{"idx": 51245, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 54.96, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 27283, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 34.7, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 45255, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 56.97, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 26284, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 52.76, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 51325, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 72.94, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 27602, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 80.55, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 26976, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 73.86, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 39929, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 80.3, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 41973, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 81.27, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 45920, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 80.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 52129, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 35.32, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 27682, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 21.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 34634, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 31.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 29287, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 19.25, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 33102, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 14.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 47474, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.78, "latency": 22.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 31486, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 28.13, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 41112, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 25.81, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 27244, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 20.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 30136, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 27.22, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 32883, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.95, "latency": 19.21, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.95}"}
+{"idx": 47407, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 24.54, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 44757, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 18.54, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 48292, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 18.98, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 30808, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 33.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 29665, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 26.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 43566, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.42, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 51003, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 21.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 42664, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 17.39, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 31432, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 22.09, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 40409, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 27010, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.68, "latency": 20.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 33620, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 24.43, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 46955, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 26.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 36095, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 34.45, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 51552, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 29.82, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 37172, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 30.4, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 49442, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.76, "latency": 43.04, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.76}"}
+{"idx": 48205, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 70.93, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 40193, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 77.69, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 51053, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 86.53, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 39004, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.82, "latency": 75.95, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.82}"}
+{"idx": 47443, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 73.99, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 39998, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 67.29, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 47804, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 47.3, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 38602, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 55.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 46780, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 29.23, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 35787, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 38.15, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 33578, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 32.38, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 38278, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 31.81, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 44456, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 46.05, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 44741, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 22.65, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 43477, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 24.9, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 27906, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.82, "latency": 19.81, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 37466, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 28.36, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 40186, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 21.68, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 42252, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 32.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 34127, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.78, "latency": 25.0, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 26657, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 24.31, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 51123, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.78, "latency": 21.22, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 46304, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 14.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 36016, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 25.09, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 46446, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 37.5, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 50197, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 25.65, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 42738, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 19.82, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 43385, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 45.01, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 39865, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 32.25, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 34139, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 25.65, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 37953, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 20.71, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 40080, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 27.17, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 28972, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 27.09, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 32452, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 30.08, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 26795, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 25.94, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 36815, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 21.46, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 49497, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.46, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 44374, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 29.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 31697, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 24.12, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 49852, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 20.19, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 28434, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 17.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 39955, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 26.28, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 31147, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 21.55, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 33726, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 19.16, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 44097, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 26.55, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 41588, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 30.49, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 40173, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 34.95, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 28574, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 33.03, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 45276, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 40.01, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 47769, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 32.71, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 41561, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 44197, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 37.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 50371, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 37.04, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 28598, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 31.44, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 39442, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 28.73, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 39288, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 20.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 50154, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 23.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 40574, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 23.14, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 34611, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 46.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 28853, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 14.05, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 48911, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.72, "latency": 24.95, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 42769, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.62, "latency": 21.98, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 27162, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 29.67, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 27030, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.62, "latency": 27.07, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 26903, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 1, "conf": 0.95, "latency": 28.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.95}"}
+{"idx": 30667, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 44.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 37224, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 52.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 50473, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 56.92, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 40905, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.68, "latency": 68.03, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 26620, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 66.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 42882, "split": "test", "truth": 1, "type": "Dos/DDos", "pred": 0, "conf": 0.72, "latency": 90.01, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 65971, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.78, "latency": 101.66, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 61059, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 103.31, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 59879, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.91, "latency": 105.01, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.91}"}
+{"idx": 69192, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 81.34, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 68068, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 112.41, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 54778, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 72.63, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 52668, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 66.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 75586, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 41.85, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 72405, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 24.1, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 63941, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 39.79, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 60162, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 29.46, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58239, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.78, "latency": 35.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 54334, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 30.01, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61620, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 26.76, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 68684, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 39.49, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 64052, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 23.28, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 62247, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 22.38, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 67864, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 19.93, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 68471, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 20.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 65256, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 18.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 63290, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 23.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 59884, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 21.25, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 53471, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 17.53, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 70999, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 23.61, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 65992, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 22.21, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 66092, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.65, "latency": 29.15, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.65}"}
+{"idx": 76224, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 25.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 74110, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 26.03, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61013, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 24.82, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 63579, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 20.95, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73390, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 21.9, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 57227, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.68, "latency": 36.23, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 55770, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 31.15, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 67294, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 25.8, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 67825, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 27.36, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 56878, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 19.48, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 73046, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 27.74, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61476, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 22.8, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 63438, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 18.99, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 63244, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 29.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 59158, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 28.42, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 55863, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 25.28, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 75434, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 24.71, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 57199, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 24.43, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 58259, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 20.1, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58168, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 27.33, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58119, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 33.82, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 74415, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 36.81, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 64344, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 32.06, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 71025, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 52.48, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 54209, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 32.36, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 70652, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 29.1, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73944, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 41.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 55090, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 44.47, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 70333, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 56.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61886, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 62.68, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73109, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 56.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 72009, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 66.21, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 61120, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 58.66, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 65605, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 46.55, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 63166, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 32.77, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 72971, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 39.83, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 56072, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 31.23, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 63311, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 41.83, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58726, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 39.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73776, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 54.74, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 74715, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 65.84, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 54776, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 87.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 69973, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 71.11, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 77364, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 50.37, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 65922, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 35.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73020, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 43.16, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 52463, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 40.17, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 53146, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 49.17, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 68133, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 36.23, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 62730, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 27.56, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 54022, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 37.7, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 59453, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.78, "latency": 34.62, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 72530, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 37.59, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 63033, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 32.65, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 66147, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.78, "latency": 40.53, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 72603, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 40.58, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 67641, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 45.32, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 59753, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.74, "latency": 43.68, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 74213, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.68, "latency": 46.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 74471, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 40.89, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 57231, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.74, "latency": 33.55, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 66060, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 37.04, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 64704, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 22.23, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 67586, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 36.06, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61260, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 45.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 57332, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.74, "latency": 83.51, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 56754, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 84.92, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 60689, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 87.69, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58738, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 104.66, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 60970, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.74, "latency": 82.05, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 64202, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 83.32, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58759, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 95.25, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 72590, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 101.86, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 55761, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 81.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 52512, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 75.43, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 58863, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 69.29, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 76748, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 72.96, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58939, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 71.63, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 63308, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 69.34, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 61520, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 32.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 62949, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 53.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 52954, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.72, "latency": 32.75, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 73281, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 42.37, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 76602, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 66.83, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 58221, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 62.38, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 53834, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 60.4, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73647, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 58.93, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 64132, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 32.04, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 76430, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 34.09, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 53513, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 52.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 52601, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 52.67, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 60257, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.65, "latency": 49.34, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.65}"}
+{"idx": 74195, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.74, "latency": 46.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 74194, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.92, "latency": 42.03, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 54136, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 47.35, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 71939, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 41.46, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 70139, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 40.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 77301, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.68, "latency": 33.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 70377, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.92, "latency": 50.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.92}"}
+{"idx": 75900, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 46.82, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 55087, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 48.01, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 60104, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 45.09, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 70829, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 43.44, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 65802, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 38.86, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 56413, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 49.17, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73620, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 57.71, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 53005, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 65.23, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 68577, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 69.65, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61039, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 72.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 56041, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.68, "latency": 84.2, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 74758, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 112.65, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 54042, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.74, "latency": 108.75, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 67801, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 104.6, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 65541, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 89.0, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 73648, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 71.62, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 64675, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 78.58, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 56431, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 54.68, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 53737, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.65, "latency": 69.12, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.65}"}
+{"idx": 68429, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 27.32, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 61068, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 26.12, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 74455, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 36.47, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 54090, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.78, "latency": 30.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 72751, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 46.32, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 72336, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 52.05, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 55330, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 46.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 59719, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 46.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 75175, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 46.33, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 77585, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 41.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 55668, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 22.29, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 65292, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 34.92, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61101, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 28.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 56134, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 23.63, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 61340, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 19.89, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 62627, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 23.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 53750, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 23.78, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 76421, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 25.46, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 74318, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 20.18, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 66114, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.68, "latency": 60.03, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 63533, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 54.63, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 53048, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 53.21, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 66028, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.62, "latency": 59.54, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 71602, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.68, "latency": 32.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 61233, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.82, "latency": 36.95, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 59431, "split": "test", "truth": 1, "type": "PortScan", "pred": 0, "conf": 0.62, "latency": 44.09, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 75993, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 38.98, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 60395, "split": "test", "truth": 1, "type": "PortScan", "pred": 1, "conf": 0.72, "latency": 33.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 78307, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 50.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 87072, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 54.1, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 87787, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 45.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 80502, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.68, "latency": 53.63, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 79747, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 45.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 81916, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 47.79, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 86956, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.78, "latency": 44.2, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 78348, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 57.01, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 86583, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 43.32, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 82210, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 36.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 81991, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 32.91, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 87575, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 21.71, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 84321, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 13.26, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 79032, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 22.74, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 82001, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 20.31, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 78188, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 24.66, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 86848, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 19.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 78776, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.74, "latency": 23.16, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.74}"}
+{"idx": 80377, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 22.11, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 84374, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 18.07, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 87551, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 17.92, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 82473, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 21.13, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 79082, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.65, "latency": 21.45, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.65}"}
+{"idx": 79598, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.82, "latency": 22.79, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 79224, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 32.55, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 85394, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 44.69, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 87032, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 40.88, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 86280, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 31.6, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 85334, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 32.61, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 85495, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 32.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 80364, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 43.83, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 80724, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 42.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 81775, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 57.36, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 86086, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 41.91, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 85235, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.68, "latency": 60.72, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 80214, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 59.47, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 78207, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 54.39, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 86114, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 36.59, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 81768, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.68, "latency": 58.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 81796, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.78, "latency": 18.45, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.78}"}
+{"idx": 80708, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.68, "latency": 28.64, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 85619, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.78, "latency": 33.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 81643, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 35.33, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 78411, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 76.56, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 86894, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.85, "latency": 58.63, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.85}"}
+{"idx": 87355, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 92.57, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 81349, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.68, "latency": 73.69, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 85692, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 44.03, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 85240, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.68, "latency": 41.55, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 84469, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 37.19, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 83945, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 44.61, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 87405, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 60.26, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 85333, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.68, "latency": 78.35, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 87270, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 73.5, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 78001, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 82.95, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 86734, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 37.61, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 80478, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 27.46, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 80632, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 27.99, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 78113, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 35.82, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 83295, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 40.52, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 87525, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 37.21, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 78572, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 36.61, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 83099, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.82, "latency": 40.06, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 78547, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 43.86, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 86777, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 46.24, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 85825, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 43.73, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 85709, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.78, "latency": 15.8, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.78}"}
+{"idx": 78575, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.62, "latency": 40.02, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 85133, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 29.82, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 80808, "split": "test", "truth": 1, "type": "Brute Force", "pred": 1, "conf": 0.72, "latency": 16.14, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 81569, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 31.51, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 83889, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.72, "latency": 27.15, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 89362, "split": "test", "truth": 1, "type": "Web Attack", "pred": 1, "conf": 0.68, "latency": 22.84, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 78017, "split": "test", "truth": 1, "type": "Brute Force", "pred": 0, "conf": 0.62, "latency": 30.41, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 88181, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.72, "latency": 36.82, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 89763, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 32.06, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 88072, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 22.76, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 89517, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 32.68, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 87881, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 25.7, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 87930, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 23.2, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 89680, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 23.48, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 89716, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.68, "latency": 24.17, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.68}"}
+{"idx": 89337, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.72, "latency": 21.35, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 89202, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 20.1, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 88050, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.62, "latency": 21.37, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 88391, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.72, "latency": 15.96, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 89326, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.72, "latency": 15.53, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 89518, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.72, "latency": 25.24, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 89112, "split": "test", "truth": 1, "type": "Web Attack", "pred": 0, "conf": 0.72, "latency": 18.67, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.72}"}
+{"idx": 90069, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.72, "latency": 24.85, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 91569, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.62, "latency": 33.89, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 91675, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.62, "latency": 36.33, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 91428, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.72, "latency": 27.48, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 89955, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.62, "latency": 40.71, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 91486, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.62, "latency": 24.42, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 90631, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.82, "latency": 19.31, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 90107, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.72, "latency": 26.69, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.72}"}
+{"idx": 91493, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.68, "latency": 22.64, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 91706, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 1, "conf": 0.82, "latency": 28.32, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.82}"}
+{"idx": 90987, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.62, "latency": 22.96, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 89985, "split": "test", "truth": 1, "type": "Botnet ARES", "pred": 0, "conf": 0.62, "latency": 26.73, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 91821, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.68, "latency": 24.98, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 91810, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.74, "latency": 39.87, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 91814, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.62, "latency": 33.55, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.62}"}
+{"idx": 91815, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.74, "latency": 29.95, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.74}"}
+{"idx": 91818, "split": "test", "truth": 1, "type": "Infiltration", "pred": 0, "conf": 0.62, "latency": 33.17, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}
+{"idx": 91803, "split": "test", "truth": 1, "type": "Infiltration", "pred": 1, "conf": 0.68, "latency": 27.22, "raw": "\n\n{\"label\": \"ATTACK\", \"confidence\": 0.68}"}
+{"idx": 91805, "split": "test", "truth": 1, "type": "Infiltration", "pred": 0, "conf": 0.62, "latency": 22.01, "raw": "\n\n{\"label\": \"BENIGN\", \"confidence\": 0.62}"}

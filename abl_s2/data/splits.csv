@@ -1,0 +1,3332 @@
+idx,split,newLabel,binary
+88542,shot,Web Attack,1
+23539,shot,Normal,0
+10855,shot,Normal,0
+74478,shot,PortScan,1
+91827,shot,Infiltration,1
+32932,shot,Dos/DDos,1
+3113,shot,Normal,0
+90675,shot,Botnet ARES,1
+704,shot,Normal,0
+82250,shot,Brute Force,1
+25664,val,Normal,0
+4585,val,Normal,0
+9895,val,Normal,0
+21163,val,Normal,0
+11771,val,Normal,0
+6582,val,Normal,0
+20801,val,Normal,0
+17973,val,Normal,0
+10492,val,Normal,0
+3410,val,Normal,0
+13738,val,Normal,0
+1950,val,Normal,0
+20944,val,Normal,0
+5089,val,Normal,0
+24346,val,Normal,0
+4890,val,Normal,0
+19446,val,Normal,0
+7463,val,Normal,0
+11398,val,Normal,0
+2397,val,Normal,0
+24496,val,Normal,0
+4695,val,Normal,0
+13880,val,Normal,0
+25729,val,Normal,0
+17496,val,Normal,0
+9063,val,Normal,0
+22269,val,Normal,0
+3661,val,Normal,0
+9568,val,Normal,0
+1473,val,Normal,0
+24996,val,Normal,0
+8739,val,Normal,0
+16334,val,Normal,0
+348,val,Normal,0
+21265,val,Normal,0
+20406,val,Normal,0
+18171,val,Normal,0
+9287,val,Normal,0
+11810,val,Normal,0
+6669,val,Normal,0
+16238,val,Normal,0
+21111,val,Normal,0
+12159,val,Normal,0
+24924,val,Normal,0
+22609,val,Normal,0
+26038,val,Normal,0
+20973,val,Normal,0
+7883,val,Normal,0
+8451,val,Normal,0
+11268,val,Normal,0
+7157,val,Normal,0
+25670,val,Normal,0
+1719,val,Normal,0
+18695,val,Normal,0
+9979,val,Normal,0
+17260,val,Normal,0
+9513,val,Normal,0
+20632,val,Normal,0
+7899,val,Normal,0
+6495,val,Normal,0
+11532,val,Normal,0
+4368,val,Normal,0
+13706,val,Normal,0
+22134,val,Normal,0
+18065,val,Normal,0
+18429,val,Normal,0
+10137,val,Normal,0
+16764,val,Normal,0
+5529,val,Normal,0
+13827,val,Normal,0
+16746,val,Normal,0
+18196,val,Normal,0
+4242,val,Normal,0
+21751,val,Normal,0
+5682,val,Normal,0
+17055,val,Normal,0
+1757,val,Normal,0
+22569,val,Normal,0
+16046,val,Normal,0
+25305,val,Normal,0
+1376,val,Normal,0
+19228,val,Normal,0
+23367,val,Normal,0
+7411,val,Normal,0
+22633,val,Normal,0
+13335,val,Normal,0
+13118,val,Normal,0
+9927,val,Normal,0
+4365,val,Normal,0
+3251,val,Normal,0
+15194,val,Normal,0
+4041,val,Normal,0
+12011,val,Normal,0
+1985,val,Normal,0
+10138,val,Normal,0
+6315,val,Normal,0
+21126,val,Normal,0
+14594,val,Normal,0
+13951,val,Normal,0
+23501,val,Normal,0
+5907,val,Normal,0
+13180,val,Normal,0
+5839,val,Normal,0
+24433,val,Normal,0
+24622,val,Normal,0
+9949,val,Normal,0
+10181,val,Normal,0
+23193,val,Normal,0
+10771,val,Normal,0
+15117,val,Normal,0
+19414,val,Normal,0
+9612,val,Normal,0
+18097,val,Normal,0
+8118,val,Normal,0
+18159,val,Normal,0
+18677,val,Normal,0
+2717,val,Normal,0
+17738,val,Normal,0
+794,val,Normal,0
+2122,val,Normal,0
+20092,val,Normal,0
+11063,val,Normal,0
+14381,val,Normal,0
+6220,val,Normal,0
+19204,val,Normal,0
+12932,val,Normal,0
+11594,val,Normal,0
+17331,val,Normal,0
+11274,val,Normal,0
+1118,val,Normal,0
+1418,val,Normal,0
+16810,val,Normal,0
+11527,val,Normal,0
+4954,val,Normal,0
+9372,val,Normal,0
+23451,val,Normal,0
+5573,val,Normal,0
+4618,val,Normal,0
+1323,val,Normal,0
+15550,val,Normal,0
+8033,val,Normal,0
+2280,val,Normal,0
+6007,val,Normal,0
+649,val,Normal,0
+7137,val,Normal,0
+8163,val,Normal,0
+14677,val,Normal,0
+13554,val,Normal,0
+15245,val,Normal,0
+12377,val,Normal,0
+28128,val,Dos/DDos,1
+40517,val,Dos/DDos,1
+47091,val,Dos/DDos,1
+48540,val,Dos/DDos,1
+35532,val,Dos/DDos,1
+30217,val,Dos/DDos,1
+37668,val,Dos/DDos,1
+28984,val,Dos/DDos,1
+31142,val,Dos/DDos,1
+27296,val,Dos/DDos,1
+33231,val,Dos/DDos,1
+41984,val,Dos/DDos,1
+48905,val,Dos/DDos,1
+27975,val,Dos/DDos,1
+44229,val,Dos/DDos,1
+41631,val,Dos/DDos,1
+36608,val,Dos/DDos,1
+44611,val,Dos/DDos,1
+46113,val,Dos/DDos,1
+48373,val,Dos/DDos,1
+27749,val,Dos/DDos,1
+40792,val,Dos/DDos,1
+36757,val,Dos/DDos,1
+32264,val,Dos/DDos,1
+35494,val,Dos/DDos,1
+51566,val,Dos/DDos,1
+36993,val,Dos/DDos,1
+40424,val,Dos/DDos,1
+45631,val,Dos/DDos,1
+45664,val,Dos/DDos,1
+41296,val,Dos/DDos,1
+29222,val,Dos/DDos,1
+40676,val,Dos/DDos,1
+49183,val,Dos/DDos,1
+36000,val,Dos/DDos,1
+40672,val,Dos/DDos,1
+37898,val,Dos/DDos,1
+45905,val,Dos/DDos,1
+39431,val,Dos/DDos,1
+44809,val,Dos/DDos,1
+43563,val,Dos/DDos,1
+34697,val,Dos/DDos,1
+27362,val,Dos/DDos,1
+42431,val,Dos/DDos,1
+31577,val,Dos/DDos,1
+49626,val,Dos/DDos,1
+50456,val,Dos/DDos,1
+36630,val,Dos/DDos,1
+34009,val,Dos/DDos,1
+49734,val,Dos/DDos,1
+28851,val,Dos/DDos,1
+37636,val,Dos/DDos,1
+39070,val,Dos/DDos,1
+44711,val,Dos/DDos,1
+39823,val,Dos/DDos,1
+30197,val,Dos/DDos,1
+35906,val,Dos/DDos,1
+32738,val,Dos/DDos,1
+30425,val,Dos/DDos,1
+42123,val,Dos/DDos,1
+75036,val,PortScan,1
+63356,val,PortScan,1
+73162,val,PortScan,1
+61426,val,PortScan,1
+54532,val,PortScan,1
+62052,val,PortScan,1
+56993,val,PortScan,1
+73887,val,PortScan,1
+59216,val,PortScan,1
+63966,val,PortScan,1
+76825,val,PortScan,1
+67086,val,PortScan,1
+62341,val,PortScan,1
+69597,val,PortScan,1
+56203,val,PortScan,1
+72883,val,PortScan,1
+74465,val,PortScan,1
+71754,val,PortScan,1
+68551,val,PortScan,1
+77392,val,PortScan,1
+57633,val,PortScan,1
+53844,val,PortScan,1
+66288,val,PortScan,1
+55295,val,PortScan,1
+68650,val,PortScan,1
+62213,val,PortScan,1
+72715,val,PortScan,1
+57780,val,PortScan,1
+54850,val,PortScan,1
+68896,val,PortScan,1
+57058,val,PortScan,1
+56582,val,PortScan,1
+56012,val,PortScan,1
+64996,val,PortScan,1
+72570,val,PortScan,1
+68673,val,PortScan,1
+66989,val,PortScan,1
+75661,val,PortScan,1
+66203,val,PortScan,1
+61367,val,PortScan,1
+59843,val,PortScan,1
+56602,val,PortScan,1
+61190,val,PortScan,1
+61626,val,PortScan,1
+71597,val,PortScan,1
+55388,val,PortScan,1
+66545,val,PortScan,1
+60476,val,PortScan,1
+52821,val,PortScan,1
+61294,val,PortScan,1
+69604,val,PortScan,1
+77273,val,PortScan,1
+54260,val,PortScan,1
+59472,val,PortScan,1
+72738,val,PortScan,1
+58878,val,PortScan,1
+60755,val,PortScan,1
+56557,val,PortScan,1
+79785,val,Brute Force,1
+82000,val,Brute Force,1
+82201,val,Brute Force,1
+80936,val,Brute Force,1
+78515,val,Brute Force,1
+84405,val,Brute Force,1
+85337,val,Brute Force,1
+78032,val,Brute Force,1
+79521,val,Brute Force,1
+81871,val,Brute Force,1
+79882,val,Brute Force,1
+84584,val,Brute Force,1
+86906,val,Brute Force,1
+86451,val,Brute Force,1
+78302,val,Brute Force,1
+79164,val,Brute Force,1
+81531,val,Brute Force,1
+80050,val,Brute Force,1
+77713,val,Brute Force,1
+79249,val,Brute Force,1
+84737,val,Brute Force,1
+78083,val,Brute Force,1
+79046,val,Brute Force,1
+88963,val,Web Attack,1
+88235,val,Web Attack,1
+88001,val,Web Attack,1
+89602,val,Web Attack,1
+88159,val,Web Attack,1
+91501,val,Botnet ARES,1
+89984,val,Botnet ARES,1
+91098,val,Botnet ARES,1
+91779,val,Botnet ARES,1
+91812,val,Infiltration,1
+91809,val,Infiltration,1
+91813,val,Infiltration,1
+24552,test,Normal,0
+9227,test,Normal,0
+1228,test,Normal,0
+26009,test,Normal,0
+9608,test,Normal,0
+23474,test,Normal,0
+2273,test,Normal,0
+25343,test,Normal,0
+14247,test,Normal,0
+19783,test,Normal,0
+20275,test,Normal,0
+16033,test,Normal,0
+17049,test,Normal,0
+11918,test,Normal,0
+19597,test,Normal,0
+5181,test,Normal,0
+7522,test,Normal,0
+5695,test,Normal,0
+6746,test,Normal,0
+17243,test,Normal,0
+22137,test,Normal,0
+11404,test,Normal,0
+12449,test,Normal,0
+664,test,Normal,0
+15405,test,Normal,0
+24385,test,Normal,0
+22706,test,Normal,0
+6527,test,Normal,0
+12131,test,Normal,0
+15479,test,Normal,0
+18606,test,Normal,0
+9304,test,Normal,0
+13614,test,Normal,0
+12874,test,Normal,0
+19628,test,Normal,0
+4583,test,Normal,0
+12273,test,Normal,0
+7559,test,Normal,0
+2702,test,Normal,0
+19862,test,Normal,0
+11742,test,Normal,0
+21464,test,Normal,0
+23442,test,Normal,0
+17044,test,Normal,0
+10072,test,Normal,0
+4538,test,Normal,0
+19390,test,Normal,0
+9669,test,Normal,0
+20934,test,Normal,0
+25961,test,Normal,0
+17562,test,Normal,0
+20593,test,Normal,0
+18529,test,Normal,0
+25467,test,Normal,0
+10579,test,Normal,0
+6412,test,Normal,0
+19102,test,Normal,0
+285,test,Normal,0
+17367,test,Normal,0
+21383,test,Normal,0
+2573,test,Normal,0
+5848,test,Normal,0
+23395,test,Normal,0
+13575,test,Normal,0
+10258,test,Normal,0
+14078,test,Normal,0
+11796,test,Normal,0
+23884,test,Normal,0
+6064,test,Normal,0
+20143,test,Normal,0
+8340,test,Normal,0
+14351,test,Normal,0
+16396,test,Normal,0
+12041,test,Normal,0
+12165,test,Normal,0
+17674,test,Normal,0
+26006,test,Normal,0
+4808,test,Normal,0
+12540,test,Normal,0
+2037,test,Normal,0
+6072,test,Normal,0
+1436,test,Normal,0
+17355,test,Normal,0
+20468,test,Normal,0
+23608,test,Normal,0
+19046,test,Normal,0
+6677,test,Normal,0
+10038,test,Normal,0
+1367,test,Normal,0
+18669,test,Normal,0
+22846,test,Normal,0
+11700,test,Normal,0
+21485,test,Normal,0
+16100,test,Normal,0
+15790,test,Normal,0
+9660,test,Normal,0
+4316,test,Normal,0
+4903,test,Normal,0
+2277,test,Normal,0
+14643,test,Normal,0
+20812,test,Normal,0
+1990,test,Normal,0
+7635,test,Normal,0
+1232,test,Normal,0
+4113,test,Normal,0
+1551,test,Normal,0
+2285,test,Normal,0
+4116,test,Normal,0
+21210,test,Normal,0
+1167,test,Normal,0
+26024,test,Normal,0
+19833,test,Normal,0
+5480,test,Normal,0
+558,test,Normal,0
+14166,test,Normal,0
+21948,test,Normal,0
+23952,test,Normal,0
+13338,test,Normal,0
+21954,test,Normal,0
+23083,test,Normal,0
+25642,test,Normal,0
+14233,test,Normal,0
+2685,test,Normal,0
+8605,test,Normal,0
+8593,test,Normal,0
+12593,test,Normal,0
+13688,test,Normal,0
+7736,test,Normal,0
+8841,test,Normal,0
+21182,test,Normal,0
+13380,test,Normal,0
+1024,test,Normal,0
+363,test,Normal,0
+13054,test,Normal,0
+3023,test,Normal,0
+11242,test,Normal,0
+11017,test,Normal,0
+2697,test,Normal,0
+1481,test,Normal,0
+7601,test,Normal,0
+3130,test,Normal,0
+23957,test,Normal,0
+6093,test,Normal,0
+24075,test,Normal,0
+20515,test,Normal,0
+5132,test,Normal,0
+3652,test,Normal,0
+21022,test,Normal,0
+12461,test,Normal,0
+10607,test,Normal,0
+1825,test,Normal,0
+16561,test,Normal,0
+1674,test,Normal,0
+20816,test,Normal,0
+24614,test,Normal,0
+16117,test,Normal,0
+5053,test,Normal,0
+8689,test,Normal,0
+12691,test,Normal,0
+16234,test,Normal,0
+1360,test,Normal,0
+21370,test,Normal,0
+20208,test,Normal,0
+23274,test,Normal,0
+10173,test,Normal,0
+17142,test,Normal,0
+10409,test,Normal,0
+24339,test,Normal,0
+13065,test,Normal,0
+3564,test,Normal,0
+2590,test,Normal,0
+14852,test,Normal,0
+581,test,Normal,0
+11818,test,Normal,0
+23615,test,Normal,0
+23710,test,Normal,0
+21153,test,Normal,0
+8701,test,Normal,0
+14814,test,Normal,0
+20153,test,Normal,0
+3953,test,Normal,0
+17082,test,Normal,0
+12918,test,Normal,0
+20689,test,Normal,0
+22358,test,Normal,0
+9639,test,Normal,0
+12551,test,Normal,0
+10074,test,Normal,0
+13834,test,Normal,0
+15886,test,Normal,0
+3541,test,Normal,0
+14771,test,Normal,0
+14485,test,Normal,0
+21645,test,Normal,0
+9644,test,Normal,0
+9198,test,Normal,0
+3382,test,Normal,0
+3453,test,Normal,0
+12396,test,Normal,0
+12476,test,Normal,0
+6186,test,Normal,0
+6680,test,Normal,0
+18265,test,Normal,0
+7453,test,Normal,0
+6983,test,Normal,0
+7766,test,Normal,0
+10482,test,Normal,0
+10811,test,Normal,0
+9970,test,Normal,0
+17106,test,Normal,0
+13478,test,Normal,0
+14471,test,Normal,0
+12360,test,Normal,0
+14184,test,Normal,0
+379,test,Normal,0
+6652,test,Normal,0
+4060,test,Normal,0
+18920,test,Normal,0
+18253,test,Normal,0
+10141,test,Normal,0
+14474,test,Normal,0
+20013,test,Normal,0
+17653,test,Normal,0
+10837,test,Normal,0
+2579,test,Normal,0
+20256,test,Normal,0
+13800,test,Normal,0
+11589,test,Normal,0
+20849,test,Normal,0
+908,test,Normal,0
+18437,test,Normal,0
+9081,test,Normal,0
+25249,test,Normal,0
+11486,test,Normal,0
+19578,test,Normal,0
+46,test,Normal,0
+15651,test,Normal,0
+20844,test,Normal,0
+25866,test,Normal,0
+16604,test,Normal,0
+23523,test,Normal,0
+4801,test,Normal,0
+2196,test,Normal,0
+4272,test,Normal,0
+517,test,Normal,0
+16125,test,Normal,0
+12199,test,Normal,0
+122,test,Normal,0
+14572,test,Normal,0
+3804,test,Normal,0
+25082,test,Normal,0
+22113,test,Normal,0
+24198,test,Normal,0
+18161,test,Normal,0
+20891,test,Normal,0
+25169,test,Normal,0
+6171,test,Normal,0
+17557,test,Normal,0
+12911,test,Normal,0
+24914,test,Normal,0
+5368,test,Normal,0
+14418,test,Normal,0
+6357,test,Normal,0
+7989,test,Normal,0
+17911,test,Normal,0
+20195,test,Normal,0
+26191,test,Normal,0
+4305,test,Normal,0
+12114,test,Normal,0
+3353,test,Normal,0
+12774,test,Normal,0
+10944,test,Normal,0
+16519,test,Normal,0
+2510,test,Normal,0
+5363,test,Normal,0
+3211,test,Normal,0
+15087,test,Normal,0
+21075,test,Normal,0
+7832,test,Normal,0
+13430,test,Normal,0
+2190,test,Normal,0
+4268,test,Normal,0
+2751,test,Normal,0
+19056,test,Normal,0
+14362,test,Normal,0
+17502,test,Normal,0
+2541,test,Normal,0
+10834,test,Normal,0
+6568,test,Normal,0
+15153,test,Normal,0
+24806,test,Normal,0
+5393,test,Normal,0
+7749,test,Normal,0
+16208,test,Normal,0
+1096,test,Normal,0
+10078,test,Normal,0
+17193,test,Normal,0
+25885,test,Normal,0
+23908,test,Normal,0
+13503,test,Normal,0
+8558,test,Normal,0
+23929,test,Normal,0
+19933,test,Normal,0
+16112,test,Normal,0
+17715,test,Normal,0
+11339,test,Normal,0
+5597,test,Normal,0
+1123,test,Normal,0
+19789,test,Normal,0
+10350,test,Normal,0
+10006,test,Normal,0
+2098,test,Normal,0
+7443,test,Normal,0
+3201,test,Normal,0
+1704,test,Normal,0
+1423,test,Normal,0
+6554,test,Normal,0
+6638,test,Normal,0
+18589,test,Normal,0
+2225,test,Normal,0
+16113,test,Normal,0
+23930,test,Normal,0
+15034,test,Normal,0
+22048,test,Normal,0
+3118,test,Normal,0
+17631,test,Normal,0
+20225,test,Normal,0
+17230,test,Normal,0
+759,test,Normal,0
+19982,test,Normal,0
+13558,test,Normal,0
+10928,test,Normal,0
+26138,test,Normal,0
+25149,test,Normal,0
+12272,test,Normal,0
+6469,test,Normal,0
+3700,test,Normal,0
+25923,test,Normal,0
+1554,test,Normal,0
+23181,test,Normal,0
+17520,test,Normal,0
+17058,test,Normal,0
+20660,test,Normal,0
+16657,test,Normal,0
+12274,test,Normal,0
+18666,test,Normal,0
+15255,test,Normal,0
+10127,test,Normal,0
+11332,test,Normal,0
+18595,test,Normal,0
+13390,test,Normal,0
+25487,test,Normal,0
+4662,test,Normal,0
+8874,test,Normal,0
+25317,test,Normal,0
+9528,test,Normal,0
+1949,test,Normal,0
+5331,test,Normal,0
+23287,test,Normal,0
+6282,test,Normal,0
+4061,test,Normal,0
+23729,test,Normal,0
+15760,test,Normal,0
+20399,test,Normal,0
+6516,test,Normal,0
+7823,test,Normal,0
+26162,test,Normal,0
+3883,test,Normal,0
+26070,test,Normal,0
+12003,test,Normal,0
+2653,test,Normal,0
+22618,test,Normal,0
+2076,test,Normal,0
+5449,test,Normal,0
+16818,test,Normal,0
+2497,test,Normal,0
+5608,test,Normal,0
+18489,test,Normal,0
+3840,test,Normal,0
+22111,test,Normal,0
+22084,test,Normal,0
+6368,test,Normal,0
+13520,test,Normal,0
+21050,test,Normal,0
+22571,test,Normal,0
+13929,test,Normal,0
+14915,test,Normal,0
+25417,test,Normal,0
+20108,test,Normal,0
+6625,test,Normal,0
+19502,test,Normal,0
+4669,test,Normal,0
+2015,test,Normal,0
+6250,test,Normal,0
+13856,test,Normal,0
+5115,test,Normal,0
+1548,test,Normal,0
+6632,test,Normal,0
+5258,test,Normal,0
+4282,test,Normal,0
+16616,test,Normal,0
+8973,test,Normal,0
+25054,test,Normal,0
+11506,test,Normal,0
+20448,test,Normal,0
+4946,test,Normal,0
+10926,test,Normal,0
+4200,test,Normal,0
+1319,test,Normal,0
+24840,test,Normal,0
+20953,test,Normal,0
+12187,test,Normal,0
+5096,test,Normal,0
+20745,test,Normal,0
+11719,test,Normal,0
+19200,test,Normal,0
+8669,test,Normal,0
+17558,test,Normal,0
+2375,test,Normal,0
+21873,test,Normal,0
+16727,test,Normal,0
+22901,test,Normal,0
+19974,test,Normal,0
+19937,test,Normal,0
+7236,test,Normal,0
+11340,test,Normal,0
+6194,test,Normal,0
+15966,test,Normal,0
+2718,test,Normal,0
+24279,test,Normal,0
+9849,test,Normal,0
+16812,test,Normal,0
+7390,test,Normal,0
+17648,test,Normal,0
+24849,test,Normal,0
+16058,test,Normal,0
+2679,test,Normal,0
+2102,test,Normal,0
+10659,test,Normal,0
+18495,test,Normal,0
+12796,test,Normal,0
+10914,test,Normal,0
+20379,test,Normal,0
+18690,test,Normal,0
+14621,test,Normal,0
+18389,test,Normal,0
+6222,test,Normal,0
+4679,test,Normal,0
+212,test,Normal,0
+17154,test,Normal,0
+6845,test,Normal,0
+14813,test,Normal,0
+866,test,Normal,0
+7778,test,Normal,0
+6852,test,Normal,0
+15776,test,Normal,0
+1161,test,Normal,0
+20893,test,Normal,0
+7149,test,Normal,0
+20900,test,Normal,0
+17121,test,Normal,0
+2737,test,Normal,0
+11109,test,Normal,0
+7698,test,Normal,0
+9293,test,Normal,0
+20790,test,Normal,0
+10266,test,Normal,0
+10656,test,Normal,0
+16719,test,Normal,0
+3267,test,Normal,0
+3779,test,Normal,0
+15591,test,Normal,0
+11111,test,Normal,0
+15252,test,Normal,0
+2082,test,Normal,0
+20078,test,Normal,0
+23058,test,Normal,0
+16882,test,Normal,0
+10029,test,Normal,0
+13203,test,Normal,0
+14285,test,Normal,0
+3938,test,Normal,0
+18162,test,Normal,0
+169,test,Normal,0
+17127,test,Normal,0
+975,test,Normal,0
+11661,test,Normal,0
+15616,test,Normal,0
+25571,test,Normal,0
+17226,test,Normal,0
+1662,test,Normal,0
+954,test,Normal,0
+3763,test,Normal,0
+18220,test,Normal,0
+11323,test,Normal,0
+6106,test,Normal,0
+16737,test,Normal,0
+21664,test,Normal,0
+8733,test,Normal,0
+3379,test,Normal,0
+42339,test,Dos/DDos,1
+46860,test,Dos/DDos,1
+29798,test,Dos/DDos,1
+37494,test,Dos/DDos,1
+44022,test,Dos/DDos,1
+40185,test,Dos/DDos,1
+35206,test,Dos/DDos,1
+40321,test,Dos/DDos,1
+33013,test,Dos/DDos,1
+30366,test,Dos/DDos,1
+50120,test,Dos/DDos,1
+38959,test,Dos/DDos,1
+42912,test,Dos/DDos,1
+28944,test,Dos/DDos,1
+36637,test,Dos/DDos,1
+33581,test,Dos/DDos,1
+26410,test,Dos/DDos,1
+27342,test,Dos/DDos,1
+47941,test,Dos/DDos,1
+44817,test,Dos/DDos,1
+51063,test,Dos/DDos,1
+30754,test,Dos/DDos,1
+31909,test,Dos/DDos,1
+31715,test,Dos/DDos,1
+32627,test,Dos/DDos,1
+39614,test,Dos/DDos,1
+48261,test,Dos/DDos,1
+38811,test,Dos/DDos,1
+42454,test,Dos/DDos,1
+40880,test,Dos/DDos,1
+34346,test,Dos/DDos,1
+37803,test,Dos/DDos,1
+40380,test,Dos/DDos,1
+49251,test,Dos/DDos,1
+30607,test,Dos/DDos,1
+34150,test,Dos/DDos,1
+47798,test,Dos/DDos,1
+39131,test,Dos/DDos,1
+47396,test,Dos/DDos,1
+35996,test,Dos/DDos,1
+42760,test,Dos/DDos,1
+28545,test,Dos/DDos,1
+36412,test,Dos/DDos,1
+47792,test,Dos/DDos,1
+26753,test,Dos/DDos,1
+49854,test,Dos/DDos,1
+31925,test,Dos/DDos,1
+28001,test,Dos/DDos,1
+35222,test,Dos/DDos,1
+38488,test,Dos/DDos,1
+34301,test,Dos/DDos,1
+48933,test,Dos/DDos,1
+27312,test,Dos/DDos,1
+36255,test,Dos/DDos,1
+32389,test,Dos/DDos,1
+39082,test,Dos/DDos,1
+50328,test,Dos/DDos,1
+30510,test,Dos/DDos,1
+33228,test,Dos/DDos,1
+51915,test,Dos/DDos,1
+32948,test,Dos/DDos,1
+44921,test,Dos/DDos,1
+50770,test,Dos/DDos,1
+52168,test,Dos/DDos,1
+44048,test,Dos/DDos,1
+45430,test,Dos/DDos,1
+30983,test,Dos/DDos,1
+42756,test,Dos/DDos,1
+45601,test,Dos/DDos,1
+35095,test,Dos/DDos,1
+28838,test,Dos/DDos,1
+42653,test,Dos/DDos,1
+29764,test,Dos/DDos,1
+38404,test,Dos/DDos,1
+40928,test,Dos/DDos,1
+30698,test,Dos/DDos,1
+37542,test,Dos/DDos,1
+50833,test,Dos/DDos,1
+34093,test,Dos/DDos,1
+51245,test,Dos/DDos,1
+32048,test,Dos/DDos,1
+27283,test,Dos/DDos,1
+34650,test,Dos/DDos,1
+27602,test,Dos/DDos,1
+51325,test,Dos/DDos,1
+45255,test,Dos/DDos,1
+26284,test,Dos/DDos,1
+26976,test,Dos/DDos,1
+39929,test,Dos/DDos,1
+41973,test,Dos/DDos,1
+52031,test,Dos/DDos,1
+45920,test,Dos/DDos,1
+52129,test,Dos/DDos,1
+34634,test,Dos/DDos,1
+27682,test,Dos/DDos,1
+29287,test,Dos/DDos,1
+33102,test,Dos/DDos,1
+47474,test,Dos/DDos,1
+31486,test,Dos/DDos,1
+41112,test,Dos/DDos,1
+27244,test,Dos/DDos,1
+27350,test,Dos/DDos,1
+30136,test,Dos/DDos,1
+28352,test,Dos/DDos,1
+32883,test,Dos/DDos,1
+47407,test,Dos/DDos,1
+44757,test,Dos/DDos,1
+30808,test,Dos/DDos,1
+48292,test,Dos/DDos,1
+29665,test,Dos/DDos,1
+43566,test,Dos/DDos,1
+51003,test,Dos/DDos,1
+42664,test,Dos/DDos,1
+31432,test,Dos/DDos,1
+40409,test,Dos/DDos,1
+36418,test,Dos/DDos,1
+27010,test,Dos/DDos,1
+33620,test,Dos/DDos,1
+46955,test,Dos/DDos,1
+50853,test,Dos/DDos,1
+36095,test,Dos/DDos,1
+51552,test,Dos/DDos,1
+37172,test,Dos/DDos,1
+49442,test,Dos/DDos,1
+48205,test,Dos/DDos,1
+40193,test,Dos/DDos,1
+51053,test,Dos/DDos,1
+51641,test,Dos/DDos,1
+39004,test,Dos/DDos,1
+47443,test,Dos/DDos,1
+39998,test,Dos/DDos,1
+38602,test,Dos/DDos,1
+47804,test,Dos/DDos,1
+46780,test,Dos/DDos,1
+35787,test,Dos/DDos,1
+45971,test,Dos/DDos,1
+33578,test,Dos/DDos,1
+44456,test,Dos/DDos,1
+26661,test,Dos/DDos,1
+38278,test,Dos/DDos,1
+44741,test,Dos/DDos,1
+43477,test,Dos/DDos,1
+37466,test,Dos/DDos,1
+27906,test,Dos/DDos,1
+40186,test,Dos/DDos,1
+42252,test,Dos/DDos,1
+34127,test,Dos/DDos,1
+26657,test,Dos/DDos,1
+51123,test,Dos/DDos,1
+46446,test,Dos/DDos,1
+46304,test,Dos/DDos,1
+36016,test,Dos/DDos,1
+50197,test,Dos/DDos,1
+43385,test,Dos/DDos,1
+39865,test,Dos/DDos,1
+42738,test,Dos/DDos,1
+34139,test,Dos/DDos,1
+37953,test,Dos/DDos,1
+40080,test,Dos/DDos,1
+28972,test,Dos/DDos,1
+32452,test,Dos/DDos,1
+26795,test,Dos/DDos,1
+36815,test,Dos/DDos,1
+49497,test,Dos/DDos,1
+44374,test,Dos/DDos,1
+31697,test,Dos/DDos,1
+49852,test,Dos/DDos,1
+28434,test,Dos/DDos,1
+39955,test,Dos/DDos,1
+31147,test,Dos/DDos,1
+33726,test,Dos/DDos,1
+44097,test,Dos/DDos,1
+41588,test,Dos/DDos,1
+40173,test,Dos/DDos,1
+28574,test,Dos/DDos,1
+45276,test,Dos/DDos,1
+47769,test,Dos/DDos,1
+41561,test,Dos/DDos,1
+44197,test,Dos/DDos,1
+50371,test,Dos/DDos,1
+28598,test,Dos/DDos,1
+39442,test,Dos/DDos,1
+34611,test,Dos/DDos,1
+39288,test,Dos/DDos,1
+50154,test,Dos/DDos,1
+40574,test,Dos/DDos,1
+48911,test,Dos/DDos,1
+28853,test,Dos/DDos,1
+27162,test,Dos/DDos,1
+42769,test,Dos/DDos,1
+27030,test,Dos/DDos,1
+30667,test,Dos/DDos,1
+26903,test,Dos/DDos,1
+37224,test,Dos/DDos,1
+50473,test,Dos/DDos,1
+40905,test,Dos/DDos,1
+26620,test,Dos/DDos,1
+42882,test,Dos/DDos,1
+47780,test,Dos/DDos,1
+65971,test,PortScan,1
+61059,test,PortScan,1
+59879,test,PortScan,1
+68068,test,PortScan,1
+52453,test,PortScan,1
+69192,test,PortScan,1
+54778,test,PortScan,1
+52668,test,PortScan,1
+75586,test,PortScan,1
+63941,test,PortScan,1
+72405,test,PortScan,1
+60162,test,PortScan,1
+71786,test,PortScan,1
+72972,test,PortScan,1
+58239,test,PortScan,1
+54334,test,PortScan,1
+69700,test,PortScan,1
+61620,test,PortScan,1
+68684,test,PortScan,1
+64052,test,PortScan,1
+62247,test,PortScan,1
+67864,test,PortScan,1
+68099,test,PortScan,1
+68471,test,PortScan,1
+65256,test,PortScan,1
+63290,test,PortScan,1
+59884,test,PortScan,1
+70999,test,PortScan,1
+53471,test,PortScan,1
+65992,test,PortScan,1
+66092,test,PortScan,1
+76224,test,PortScan,1
+74110,test,PortScan,1
+58246,test,PortScan,1
+61013,test,PortScan,1
+63579,test,PortScan,1
+73390,test,PortScan,1
+57227,test,PortScan,1
+55770,test,PortScan,1
+67294,test,PortScan,1
+67825,test,PortScan,1
+56878,test,PortScan,1
+73046,test,PortScan,1
+61476,test,PortScan,1
+55528,test,PortScan,1
+63438,test,PortScan,1
+63244,test,PortScan,1
+59158,test,PortScan,1
+55863,test,PortScan,1
+75434,test,PortScan,1
+57199,test,PortScan,1
+58259,test,PortScan,1
+58168,test,PortScan,1
+58119,test,PortScan,1
+71025,test,PortScan,1
+74415,test,PortScan,1
+64344,test,PortScan,1
+54209,test,PortScan,1
+68508,test,PortScan,1
+70652,test,PortScan,1
+73944,test,PortScan,1
+55090,test,PortScan,1
+70333,test,PortScan,1
+61886,test,PortScan,1
+72009,test,PortScan,1
+73109,test,PortScan,1
+61120,test,PortScan,1
+65605,test,PortScan,1
+63166,test,PortScan,1
+72971,test,PortScan,1
+56072,test,PortScan,1
+63311,test,PortScan,1
+58726,test,PortScan,1
+73776,test,PortScan,1
+54776,test,PortScan,1
+74715,test,PortScan,1
+69973,test,PortScan,1
+76494,test,PortScan,1
+77364,test,PortScan,1
+65922,test,PortScan,1
+73020,test,PortScan,1
+67345,test,PortScan,1
+53146,test,PortScan,1
+52463,test,PortScan,1
+68133,test,PortScan,1
+62730,test,PortScan,1
+54022,test,PortScan,1
+59453,test,PortScan,1
+74133,test,PortScan,1
+72530,test,PortScan,1
+63033,test,PortScan,1
+72736,test,PortScan,1
+66147,test,PortScan,1
+66640,test,PortScan,1
+72603,test,PortScan,1
+67641,test,PortScan,1
+59753,test,PortScan,1
+74213,test,PortScan,1
+74471,test,PortScan,1
+57231,test,PortScan,1
+66060,test,PortScan,1
+64704,test,PortScan,1
+66548,test,PortScan,1
+67586,test,PortScan,1
+66744,test,PortScan,1
+61260,test,PortScan,1
+57332,test,PortScan,1
+56754,test,PortScan,1
+58738,test,PortScan,1
+60689,test,PortScan,1
+60970,test,PortScan,1
+64202,test,PortScan,1
+72590,test,PortScan,1
+58759,test,PortScan,1
+55761,test,PortScan,1
+52512,test,PortScan,1
+58863,test,PortScan,1
+76748,test,PortScan,1
+58939,test,PortScan,1
+63308,test,PortScan,1
+62949,test,PortScan,1
+61520,test,PortScan,1
+73281,test,PortScan,1
+52954,test,PortScan,1
+76602,test,PortScan,1
+58221,test,PortScan,1
+53834,test,PortScan,1
+73647,test,PortScan,1
+64132,test,PortScan,1
+76430,test,PortScan,1
+53513,test,PortScan,1
+54785,test,PortScan,1
+52601,test,PortScan,1
+60257,test,PortScan,1
+74195,test,PortScan,1
+62585,test,PortScan,1
+74194,test,PortScan,1
+54136,test,PortScan,1
+71939,test,PortScan,1
+70139,test,PortScan,1
+77301,test,PortScan,1
+70377,test,PortScan,1
+75900,test,PortScan,1
+55087,test,PortScan,1
+60104,test,PortScan,1
+70829,test,PortScan,1
+65802,test,PortScan,1
+56413,test,PortScan,1
+73620,test,PortScan,1
+53005,test,PortScan,1
+68577,test,PortScan,1
+61039,test,PortScan,1
+72457,test,PortScan,1
+56041,test,PortScan,1
+74758,test,PortScan,1
+54042,test,PortScan,1
+67801,test,PortScan,1
+65541,test,PortScan,1
+64675,test,PortScan,1
+73648,test,PortScan,1
+53737,test,PortScan,1
+56431,test,PortScan,1
+68429,test,PortScan,1
+61068,test,PortScan,1
+72751,test,PortScan,1
+74455,test,PortScan,1
+54090,test,PortScan,1
+72336,test,PortScan,1
+55330,test,PortScan,1
+59719,test,PortScan,1
+75175,test,PortScan,1
+77585,test,PortScan,1
+65292,test,PortScan,1
+55668,test,PortScan,1
+61101,test,PortScan,1
+56134,test,PortScan,1
+54630,test,PortScan,1
+61340,test,PortScan,1
+62627,test,PortScan,1
+53750,test,PortScan,1
+76421,test,PortScan,1
+74318,test,PortScan,1
+66114,test,PortScan,1
+63533,test,PortScan,1
+73719,test,PortScan,1
+66028,test,PortScan,1
+53048,test,PortScan,1
+68428,test,PortScan,1
+71602,test,PortScan,1
+59431,test,PortScan,1
+61233,test,PortScan,1
+75993,test,PortScan,1
+74202,test,PortScan,1
+60395,test,PortScan,1
+78307,test,Brute Force,1
+87072,test,Brute Force,1
+80502,test,Brute Force,1
+87787,test,Brute Force,1
+79747,test,Brute Force,1
+81916,test,Brute Force,1
+86956,test,Brute Force,1
+78348,test,Brute Force,1
+86583,test,Brute Force,1
+82210,test,Brute Force,1
+81991,test,Brute Force,1
+87575,test,Brute Force,1
+84321,test,Brute Force,1
+79032,test,Brute Force,1
+82001,test,Brute Force,1
+78188,test,Brute Force,1
+86848,test,Brute Force,1
+78776,test,Brute Force,1
+80377,test,Brute Force,1
+84374,test,Brute Force,1
+87551,test,Brute Force,1
+82473,test,Brute Force,1
+79082,test,Brute Force,1
+85394,test,Brute Force,1
+83141,test,Brute Force,1
+87032,test,Brute Force,1
+79224,test,Brute Force,1
+79598,test,Brute Force,1
+86280,test,Brute Force,1
+85334,test,Brute Force,1
+80364,test,Brute Force,1
+85495,test,Brute Force,1
+81775,test,Brute Force,1
+80724,test,Brute Force,1
+87595,test,Brute Force,1
+86086,test,Brute Force,1
+85235,test,Brute Force,1
+80214,test,Brute Force,1
+78207,test,Brute Force,1
+81768,test,Brute Force,1
+86114,test,Brute Force,1
+80708,test,Brute Force,1
+85214,test,Brute Force,1
+81796,test,Brute Force,1
+85619,test,Brute Force,1
+81643,test,Brute Force,1
+87355,test,Brute Force,1
+78411,test,Brute Force,1
+81349,test,Brute Force,1
+86894,test,Brute Force,1
+85692,test,Brute Force,1
+85240,test,Brute Force,1
+83945,test,Brute Force,1
+84469,test,Brute Force,1
+85333,test,Brute Force,1
+84939,test,Brute Force,1
+87405,test,Brute Force,1
+78001,test,Brute Force,1
+87270,test,Brute Force,1
+86734,test,Brute Force,1
+80478,test,Brute Force,1
+80632,test,Brute Force,1
+78113,test,Brute Force,1
+83295,test,Brute Force,1
+87525,test,Brute Force,1
+78572,test,Brute Force,1
+83099,test,Brute Force,1
+78547,test,Brute Force,1
+86777,test,Brute Force,1
+85825,test,Brute Force,1
+78575,test,Brute Force,1
+85133,test,Brute Force,1
+82781,test,Brute Force,1
+85709,test,Brute Force,1
+80808,test,Brute Force,1
+81569,test,Brute Force,1
+83889,test,Brute Force,1
+78017,test,Brute Force,1
+89362,test,Web Attack,1
+88181,test,Web Attack,1
+89763,test,Web Attack,1
+89517,test,Web Attack,1
+88072,test,Web Attack,1
+87881,test,Web Attack,1
+87930,test,Web Attack,1
+89680,test,Web Attack,1
+89716,test,Web Attack,1
+89337,test,Web Attack,1
+89202,test,Web Attack,1
+88050,test,Web Attack,1
+88391,test,Web Attack,1
+89518,test,Web Attack,1
+89326,test,Web Attack,1
+89112,test,Web Attack,1
+91569,test,Botnet ARES,1
+90069,test,Botnet ARES,1
+91675,test,Botnet ARES,1
+89955,test,Botnet ARES,1
+91428,test,Botnet ARES,1
+91486,test,Botnet ARES,1
+90159,test,Botnet ARES,1
+90631,test,Botnet ARES,1
+90107,test,Botnet ARES,1
+91683,test,Botnet ARES,1
+91493,test,Botnet ARES,1
+91706,test,Botnet ARES,1
+90987,test,Botnet ARES,1
+89985,test,Botnet ARES,1
+91810,test,Infiltration,1
+91821,test,Infiltration,1
+91814,test,Infiltration,1
+91815,test,Infiltration,1
+91818,test,Infiltration,1
+91803,test,Infiltration,1
+91811,test,Infiltration,1
+91805,test,Infiltration,1
+23534,pool,Normal,0
+7121,pool,Normal,0
+26183,pool,Normal,0
+648,pool,Normal,0
+20582,pool,Normal,0
+11812,pool,Normal,0
+13283,pool,Normal,0
+6085,pool,Normal,0
+5336,pool,Normal,0
+2630,pool,Normal,0
+12769,pool,Normal,0
+22265,pool,Normal,0
+15823,pool,Normal,0
+17314,pool,Normal,0
+12180,pool,Normal,0
+1645,pool,Normal,0
+13566,pool,Normal,0
+7469,pool,Normal,0
+3515,pool,Normal,0
+11764,pool,Normal,0
+23880,pool,Normal,0
+5294,pool,Normal,0
+3850,pool,Normal,0
+23817,pool,Normal,0
+24898,pool,Normal,0
+15674,pool,Normal,0
+16136,pool,Normal,0
+2862,pool,Normal,0
+8417,pool,Normal,0
+24166,pool,Normal,0
+25925,pool,Normal,0
+12534,pool,Normal,0
+24665,pool,Normal,0
+23183,pool,Normal,0
+12133,pool,Normal,0
+12602,pool,Normal,0
+22146,pool,Normal,0
+9403,pool,Normal,0
+4606,pool,Normal,0
+3543,pool,Normal,0
+2038,pool,Normal,0
+21548,pool,Normal,0
+5481,pool,Normal,0
+5669,pool,Normal,0
+16263,pool,Normal,0
+15246,pool,Normal,0
+641,pool,Normal,0
+6713,pool,Normal,0
+8145,pool,Normal,0
+9936,pool,Normal,0
+1498,pool,Normal,0
+3630,pool,Normal,0
+10529,pool,Normal,0
+4837,pool,Normal,0
+6502,pool,Normal,0
+9262,pool,Normal,0
+11955,pool,Normal,0
+19946,pool,Normal,0
+9907,pool,Normal,0
+7772,pool,Normal,0
+12786,pool,Normal,0
+18409,pool,Normal,0
+8787,pool,Normal,0
+10814,pool,Normal,0
+23279,pool,Normal,0
+4111,pool,Normal,0
+24196,pool,Normal,0
+14838,pool,Normal,0
+8630,pool,Normal,0
+2201,pool,Normal,0
+23935,pool,Normal,0
+17871,pool,Normal,0
+13152,pool,Normal,0
+3143,pool,Normal,0
+5064,pool,Normal,0
+9731,pool,Normal,0
+20600,pool,Normal,0
+25401,pool,Normal,0
+1396,pool,Normal,0
+2295,pool,Normal,0
+570,pool,Normal,0
+17340,pool,Normal,0
+10806,pool,Normal,0
+9368,pool,Normal,0
+2478,pool,Normal,0
+21624,pool,Normal,0
+3610,pool,Normal,0
+17571,pool,Normal,0
+15957,pool,Normal,0
+8687,pool,Normal,0
+24536,pool,Normal,0
+25574,pool,Normal,0
+20692,pool,Normal,0
+15704,pool,Normal,0
+23901,pool,Normal,0
+781,pool,Normal,0
+15185,pool,Normal,0
+17433,pool,Normal,0
+6619,pool,Normal,0
+18135,pool,Normal,0
+17287,pool,Normal,0
+19258,pool,Normal,0
+18512,pool,Normal,0
+906,pool,Normal,0
+10861,pool,Normal,0
+11578,pool,Normal,0
+8042,pool,Normal,0
+8189,pool,Normal,0
+1365,pool,Normal,0
+25797,pool,Normal,0
+989,pool,Normal,0
+3188,pool,Normal,0
+25196,pool,Normal,0
+17572,pool,Normal,0
+6060,pool,Normal,0
+23849,pool,Normal,0
+21079,pool,Normal,0
+15489,pool,Normal,0
+14072,pool,Normal,0
+14294,pool,Normal,0
+21618,pool,Normal,0
+23275,pool,Normal,0
+20882,pool,Normal,0
+5203,pool,Normal,0
+19374,pool,Normal,0
+22242,pool,Normal,0
+2161,pool,Normal,0
+2816,pool,Normal,0
+184,pool,Normal,0
+19846,pool,Normal,0
+18885,pool,Normal,0
+22894,pool,Normal,0
+11573,pool,Normal,0
+11465,pool,Normal,0
+5773,pool,Normal,0
+15113,pool,Normal,0
+8260,pool,Normal,0
+2689,pool,Normal,0
+21536,pool,Normal,0
+3647,pool,Normal,0
+13132,pool,Normal,0
+11313,pool,Normal,0
+10079,pool,Normal,0
+18325,pool,Normal,0
+7337,pool,Normal,0
+7206,pool,Normal,0
+22184,pool,Normal,0
+18100,pool,Normal,0
+5536,pool,Normal,0
+9489,pool,Normal,0
+7824,pool,Normal,0
+11416,pool,Normal,0
+14492,pool,Normal,0
+12291,pool,Normal,0
+5003,pool,Normal,0
+5931,pool,Normal,0
+14801,pool,Normal,0
+8188,pool,Normal,0
+11988,pool,Normal,0
+25756,pool,Normal,0
+5974,pool,Normal,0
+9482,pool,Normal,0
+11786,pool,Normal,0
+25999,pool,Normal,0
+187,pool,Normal,0
+23658,pool,Normal,0
+13960,pool,Normal,0
+23010,pool,Normal,0
+22286,pool,Normal,0
+24774,pool,Normal,0
+5223,pool,Normal,0
+12789,pool,Normal,0
+25031,pool,Normal,0
+19254,pool,Normal,0
+18967,pool,Normal,0
+679,pool,Normal,0
+11408,pool,Normal,0
+14739,pool,Normal,0
+10728,pool,Normal,0
+5678,pool,Normal,0
+8615,pool,Normal,0
+9174,pool,Normal,0
+22058,pool,Normal,0
+6636,pool,Normal,0
+16370,pool,Normal,0
+4183,pool,Normal,0
+12100,pool,Normal,0
+20084,pool,Normal,0
+8272,pool,Normal,0
+8925,pool,Normal,0
+20488,pool,Normal,0
+20811,pool,Normal,0
+3870,pool,Normal,0
+21181,pool,Normal,0
+7627,pool,Normal,0
+8294,pool,Normal,0
+18921,pool,Normal,0
+1463,pool,Normal,0
+9010,pool,Normal,0
+18937,pool,Normal,0
+7083,pool,Normal,0
+17521,pool,Normal,0
+25187,pool,Normal,0
+5348,pool,Normal,0
+16977,pool,Normal,0
+12253,pool,Normal,0
+16066,pool,Normal,0
+12626,pool,Normal,0
+11482,pool,Normal,0
+25105,pool,Normal,0
+6510,pool,Normal,0
+20855,pool,Normal,0
+18501,pool,Normal,0
+754,pool,Normal,0
+19553,pool,Normal,0
+13721,pool,Normal,0
+10716,pool,Normal,0
+9778,pool,Normal,0
+20276,pool,Normal,0
+10668,pool,Normal,0
+12508,pool,Normal,0
+18850,pool,Normal,0
+15354,pool,Normal,0
+24354,pool,Normal,0
+23020,pool,Normal,0
+15259,pool,Normal,0
+16179,pool,Normal,0
+3366,pool,Normal,0
+12381,pool,Normal,0
+14252,pool,Normal,0
+6570,pool,Normal,0
+8460,pool,Normal,0
+24985,pool,Normal,0
+10010,pool,Normal,0
+10932,pool,Normal,0
+20266,pool,Normal,0
+24163,pool,Normal,0
+12427,pool,Normal,0
+21289,pool,Normal,0
+3787,pool,Normal,0
+175,pool,Normal,0
+20730,pool,Normal,0
+21332,pool,Normal,0
+13229,pool,Normal,0
+13997,pool,Normal,0
+24370,pool,Normal,0
+14555,pool,Normal,0
+23471,pool,Normal,0
+25010,pool,Normal,0
+10375,pool,Normal,0
+15038,pool,Normal,0
+7143,pool,Normal,0
+17407,pool,Normal,0
+11872,pool,Normal,0
+3462,pool,Normal,0
+16170,pool,Normal,0
+22615,pool,Normal,0
+13603,pool,Normal,0
+7266,pool,Normal,0
+6855,pool,Normal,0
+410,pool,Normal,0
+24291,pool,Normal,0
+8013,pool,Normal,0
+16356,pool,Normal,0
+2363,pool,Normal,0
+13250,pool,Normal,0
+3365,pool,Normal,0
+20676,pool,Normal,0
+23637,pool,Normal,0
+18649,pool,Normal,0
+17633,pool,Normal,0
+7673,pool,Normal,0
+9821,pool,Normal,0
+15052,pool,Normal,0
+21063,pool,Normal,0
+12264,pool,Normal,0
+1921,pool,Normal,0
+22893,pool,Normal,0
+9695,pool,Normal,0
+2748,pool,Normal,0
+18132,pool,Normal,0
+13682,pool,Normal,0
+20550,pool,Normal,0
+5592,pool,Normal,0
+18694,pool,Normal,0
+17440,pool,Normal,0
+11127,pool,Normal,0
+10937,pool,Normal,0
+7605,pool,Normal,0
+17963,pool,Normal,0
+22561,pool,Normal,0
+5908,pool,Normal,0
+3261,pool,Normal,0
+1406,pool,Normal,0
+16841,pool,Normal,0
+11100,pool,Normal,0
+19639,pool,Normal,0
+6017,pool,Normal,0
+1486,pool,Normal,0
+10896,pool,Normal,0
+22960,pool,Normal,0
+8393,pool,Normal,0
+3441,pool,Normal,0
+20042,pool,Normal,0
+24016,pool,Normal,0
+23922,pool,Normal,0
+12245,pool,Normal,0
+18546,pool,Normal,0
+8242,pool,Normal,0
+14533,pool,Normal,0
+16359,pool,Normal,0
+16030,pool,Normal,0
+6525,pool,Normal,0
+18715,pool,Normal,0
+6523,pool,Normal,0
+5167,pool,Normal,0
+3922,pool,Normal,0
+25909,pool,Normal,0
+21463,pool,Normal,0
+25184,pool,Normal,0
+5316,pool,Normal,0
+19964,pool,Normal,0
+9645,pool,Normal,0
+24617,pool,Normal,0
+17484,pool,Normal,0
+14440,pool,Normal,0
+24074,pool,Normal,0
+20035,pool,Normal,0
+19025,pool,Normal,0
+5799,pool,Normal,0
+15487,pool,Normal,0
+12496,pool,Normal,0
+3659,pool,Normal,0
+6139,pool,Normal,0
+17043,pool,Normal,0
+23686,pool,Normal,0
+17678,pool,Normal,0
+7769,pool,Normal,0
+17637,pool,Normal,0
+23891,pool,Normal,0
+124,pool,Normal,0
+18093,pool,Normal,0
+24760,pool,Normal,0
+14655,pool,Normal,0
+16499,pool,Normal,0
+24116,pool,Normal,0
+13448,pool,Normal,0
+1810,pool,Normal,0
+9068,pool,Normal,0
+16511,pool,Normal,0
+6768,pool,Normal,0
+11292,pool,Normal,0
+19907,pool,Normal,0
+18336,pool,Normal,0
+2230,pool,Normal,0
+15775,pool,Normal,0
+1753,pool,Normal,0
+5474,pool,Normal,0
+15396,pool,Normal,0
+18848,pool,Normal,0
+14552,pool,Normal,0
+1876,pool,Normal,0
+5358,pool,Normal,0
+23588,pool,Normal,0
+14283,pool,Normal,0
+12293,pool,Normal,0
+21729,pool,Normal,0
+9869,pool,Normal,0
+24618,pool,Normal,0
+5382,pool,Normal,0
+4840,pool,Normal,0
+4150,pool,Normal,0
+1253,pool,Normal,0
+22951,pool,Normal,0
+11474,pool,Normal,0
+25311,pool,Normal,0
+9363,pool,Normal,0
+22297,pool,Normal,0
+18735,pool,Normal,0
+22832,pool,Normal,0
+7381,pool,Normal,0
+6608,pool,Normal,0
+22545,pool,Normal,0
+9788,pool,Normal,0
+25523,pool,Normal,0
+24288,pool,Normal,0
+21503,pool,Normal,0
+3517,pool,Normal,0
+4036,pool,Normal,0
+5063,pool,Normal,0
+23036,pool,Normal,0
+9831,pool,Normal,0
+17825,pool,Normal,0
+5370,pool,Normal,0
+8852,pool,Normal,0
+7563,pool,Normal,0
+8368,pool,Normal,0
+9278,pool,Normal,0
+15123,pool,Normal,0
+18763,pool,Normal,0
+17441,pool,Normal,0
+12785,pool,Normal,0
+3923,pool,Normal,0
+5692,pool,Normal,0
+3291,pool,Normal,0
+18072,pool,Normal,0
+7731,pool,Normal,0
+5102,pool,Normal,0
+24380,pool,Normal,0
+23550,pool,Normal,0
+8786,pool,Normal,0
+17050,pool,Normal,0
+1070,pool,Normal,0
+10971,pool,Normal,0
+6497,pool,Normal,0
+25781,pool,Normal,0
+25977,pool,Normal,0
+3742,pool,Normal,0
+10599,pool,Normal,0
+3772,pool,Normal,0
+10882,pool,Normal,0
+14828,pool,Normal,0
+11860,pool,Normal,0
+16095,pool,Normal,0
+25858,pool,Normal,0
+16086,pool,Normal,0
+16158,pool,Normal,0
+26155,pool,Normal,0
+5108,pool,Normal,0
+5648,pool,Normal,0
+5787,pool,Normal,0
+22713,pool,Normal,0
+22153,pool,Normal,0
+1087,pool,Normal,0
+9789,pool,Normal,0
+25591,pool,Normal,0
+4793,pool,Normal,0
+11097,pool,Normal,0
+252,pool,Normal,0
+14913,pool,Normal,0
+13975,pool,Normal,0
+15020,pool,Normal,0
+1149,pool,Normal,0
+20750,pool,Normal,0
+3425,pool,Normal,0
+1392,pool,Normal,0
+17712,pool,Normal,0
+5786,pool,Normal,0
+15403,pool,Normal,0
+8012,pool,Normal,0
+4761,pool,Normal,0
+11853,pool,Normal,0
+20210,pool,Normal,0
+2644,pool,Normal,0
+15262,pool,Normal,0
+7525,pool,Normal,0
+589,pool,Normal,0
+5163,pool,Normal,0
+25653,pool,Normal,0
+21484,pool,Normal,0
+1638,pool,Normal,0
+11061,pool,Normal,0
+20635,pool,Normal,0
+13546,pool,Normal,0
+13570,pool,Normal,0
+15593,pool,Normal,0
+26020,pool,Normal,0
+3344,pool,Normal,0
+16019,pool,Normal,0
+2382,pool,Normal,0
+4621,pool,Normal,0
+18330,pool,Normal,0
+150,pool,Normal,0
+210,pool,Normal,0
+16932,pool,Normal,0
+11470,pool,Normal,0
+13936,pool,Normal,0
+10629,pool,Normal,0
+1782,pool,Normal,0
+1394,pool,Normal,0
+4168,pool,Normal,0
+8510,pool,Normal,0
+9521,pool,Normal,0
+646,pool,Normal,0
+19543,pool,Normal,0
+25959,pool,Normal,0
+16707,pool,Normal,0
+7950,pool,Normal,0
+7029,pool,Normal,0
+8386,pool,Normal,0
+23111,pool,Normal,0
+2064,pool,Normal,0
+25573,pool,Normal,0
+26077,pool,Normal,0
+16867,pool,Normal,0
+10420,pool,Normal,0
+18083,pool,Normal,0
+12923,pool,Normal,0
+20239,pool,Normal,0
+9292,pool,Normal,0
+21817,pool,Normal,0
+8501,pool,Normal,0
+22012,pool,Normal,0
+21169,pool,Normal,0
+24799,pool,Normal,0
+2507,pool,Normal,0
+18237,pool,Normal,0
+5981,pool,Normal,0
+5042,pool,Normal,0
+842,pool,Normal,0
+14319,pool,Normal,0
+15013,pool,Normal,0
+16565,pool,Normal,0
+7939,pool,Normal,0
+24130,pool,Normal,0
+17200,pool,Normal,0
+12594,pool,Normal,0
+25828,pool,Normal,0
+5158,pool,Normal,0
+20713,pool,Normal,0
+19568,pool,Normal,0
+9003,pool,Normal,0
+9955,pool,Normal,0
+7945,pool,Normal,0
+11272,pool,Normal,0
+18620,pool,Normal,0
+4228,pool,Normal,0
+2792,pool,Normal,0
+2760,pool,Normal,0
+11134,pool,Normal,0
+14185,pool,Normal,0
+18138,pool,Normal,0
+295,pool,Normal,0
+13226,pool,Normal,0
+15131,pool,Normal,0
+8821,pool,Normal,0
+21325,pool,Normal,0
+9975,pool,Normal,0
+12559,pool,Normal,0
+3110,pool,Normal,0
+11204,pool,Normal,0
+23164,pool,Normal,0
+14240,pool,Normal,0
+13487,pool,Normal,0
+13334,pool,Normal,0
+2379,pool,Normal,0
+23206,pool,Normal,0
+21955,pool,Normal,0
+15372,pool,Normal,0
+18500,pool,Normal,0
+21471,pool,Normal,0
+7510,pool,Normal,0
+25051,pool,Normal,0
+21647,pool,Normal,0
+4321,pool,Normal,0
+14952,pool,Normal,0
+16666,pool,Normal,0
+15350,pool,Normal,0
+5919,pool,Normal,0
+6152,pool,Normal,0
+15884,pool,Normal,0
+7189,pool,Normal,0
+10365,pool,Normal,0
+23331,pool,Normal,0
+17956,pool,Normal,0
+4110,pool,Normal,0
+25558,pool,Normal,0
+22635,pool,Normal,0
+8047,pool,Normal,0
+1830,pool,Normal,0
+1809,pool,Normal,0
+5938,pool,Normal,0
+1743,pool,Normal,0
+18225,pool,Normal,0
+19210,pool,Normal,0
+10830,pool,Normal,0
+25514,pool,Normal,0
+4051,pool,Normal,0
+24573,pool,Normal,0
+8896,pool,Normal,0
+23555,pool,Normal,0
+1234,pool,Normal,0
+4502,pool,Normal,0
+4800,pool,Normal,0
+16483,pool,Normal,0
+13058,pool,Normal,0
+21217,pool,Normal,0
+642,pool,Normal,0
+20679,pool,Normal,0
+11123,pool,Normal,0
+14808,pool,Normal,0
+8974,pool,Normal,0
+16109,pool,Normal,0
+1210,pool,Normal,0
+1359,pool,Normal,0
+1982,pool,Normal,0
+25089,pool,Normal,0
+17113,pool,Normal,0
+5131,pool,Normal,0
+9898,pool,Normal,0
+12988,pool,Normal,0
+7857,pool,Normal,0
+18487,pool,Normal,0
+5078,pool,Normal,0
+14506,pool,Normal,0
+24557,pool,Normal,0
+21264,pool,Normal,0
+9738,pool,Normal,0
+19333,pool,Normal,0
+15449,pool,Normal,0
+5517,pool,Normal,0
+24797,pool,Normal,0
+365,pool,Normal,0
+341,pool,Normal,0
+8021,pool,Normal,0
+22926,pool,Normal,0
+10783,pool,Normal,0
+24487,pool,Normal,0
+6750,pool,Normal,0
+16042,pool,Normal,0
+3116,pool,Normal,0
+8853,pool,Normal,0
+1755,pool,Normal,0
+7203,pool,Normal,0
+12608,pool,Normal,0
+25139,pool,Normal,0
+5755,pool,Normal,0
+18129,pool,Normal,0
+20022,pool,Normal,0
+3591,pool,Normal,0
+7177,pool,Normal,0
+4932,pool,Normal,0
+22275,pool,Normal,0
+10886,pool,Normal,0
+22284,pool,Normal,0
+8129,pool,Normal,0
+3270,pool,Normal,0
+10878,pool,Normal,0
+24733,pool,Normal,0
+1855,pool,Normal,0
+10977,pool,Normal,0
+12763,pool,Normal,0
+4133,pool,Normal,0
+21397,pool,Normal,0
+11876,pool,Normal,0
+12609,pool,Normal,0
+19251,pool,Normal,0
+15011,pool,Normal,0
+9580,pool,Normal,0
+11207,pool,Normal,0
+23554,pool,Normal,0
+17264,pool,Normal,0
+20341,pool,Normal,0
+3531,pool,Normal,0
+18899,pool,Normal,0
+12935,pool,Normal,0
+16476,pool,Normal,0
+22069,pool,Normal,0
+2429,pool,Normal,0
+13883,pool,Normal,0
+9499,pool,Normal,0
+17794,pool,Normal,0
+7211,pool,Normal,0
+17818,pool,Normal,0
+10979,pool,Normal,0
+5164,pool,Normal,0
+22230,pool,Normal,0
+9438,pool,Normal,0
+25308,pool,Normal,0
+21396,pool,Normal,0
+6604,pool,Normal,0
+16119,pool,Normal,0
+25475,pool,Normal,0
+20099,pool,Normal,0
+845,pool,Normal,0
+22292,pool,Normal,0
+13598,pool,Normal,0
+8229,pool,Normal,0
+18064,pool,Normal,0
+25701,pool,Normal,0
+13262,pool,Normal,0
+25077,pool,Normal,0
+21258,pool,Normal,0
+2319,pool,Normal,0
+12376,pool,Normal,0
+23475,pool,Normal,0
+21969,pool,Normal,0
+4921,pool,Normal,0
+16656,pool,Normal,0
+19482,pool,Normal,0
+21129,pool,Normal,0
+15613,pool,Normal,0
+19460,pool,Normal,0
+6684,pool,Normal,0
+13355,pool,Normal,0
+176,pool,Normal,0
+5282,pool,Normal,0
+12814,pool,Normal,0
+13919,pool,Normal,0
+17117,pool,Normal,0
+24142,pool,Normal,0
+17285,pool,Normal,0
+14496,pool,Normal,0
+14060,pool,Normal,0
+6701,pool,Normal,0
+19743,pool,Normal,0
+16893,pool,Normal,0
+7566,pool,Normal,0
+19185,pool,Normal,0
+12655,pool,Normal,0
+18151,pool,Normal,0
+20387,pool,Normal,0
+24479,pool,Normal,0
+2602,pool,Normal,0
+19111,pool,Normal,0
+20920,pool,Normal,0
+21385,pool,Normal,0
+3138,pool,Normal,0
+18481,pool,Normal,0
+23401,pool,Normal,0
+4584,pool,Normal,0
+20314,pool,Normal,0
+12383,pool,Normal,0
+23646,pool,Normal,0
+4893,pool,Normal,0
+3100,pool,Normal,0
+9729,pool,Normal,0
+19769,pool,Normal,0
+19317,pool,Normal,0
+4184,pool,Normal,0
+14889,pool,Normal,0
+22652,pool,Normal,0
+15588,pool,Normal,0
+17438,pool,Normal,0
+6254,pool,Normal,0
+21745,pool,Normal,0
+23778,pool,Normal,0
+11370,pool,Normal,0
+14863,pool,Normal,0
+24488,pool,Normal,0
+11478,pool,Normal,0
+6219,pool,Normal,0
+13109,pool,Normal,0
+11035,pool,Normal,0
+25875,pool,Normal,0
+20287,pool,Normal,0
+25849,pool,Normal,0
+228,pool,Normal,0
+7251,pool,Normal,0
+24086,pool,Normal,0
+11326,pool,Normal,0
+24811,pool,Normal,0
+3973,pool,Normal,0
+5952,pool,Normal,0
+18852,pool,Normal,0
+6547,pool,Normal,0
+1244,pool,Normal,0
+4601,pool,Normal,0
+23683,pool,Normal,0
+21615,pool,Normal,0
+5546,pool,Normal,0
+2939,pool,Normal,0
+18113,pool,Normal,0
+14871,pool,Normal,0
+13617,pool,Normal,0
+21092,pool,Normal,0
+5025,pool,Normal,0
+10504,pool,Normal,0
+2322,pool,Normal,0
+21596,pool,Normal,0
+11266,pool,Normal,0
+14696,pool,Normal,0
+16664,pool,Normal,0
+26167,pool,Normal,0
+22881,pool,Normal,0
+14128,pool,Normal,0
+24944,pool,Normal,0
+20626,pool,Normal,0
+1283,pool,Normal,0
+9994,pool,Normal,0
+18683,pool,Normal,0
+10879,pool,Normal,0
+16564,pool,Normal,0
+15465,pool,Normal,0
+11180,pool,Normal,0
+15727,pool,Normal,0
+22227,pool,Normal,0
+5506,pool,Normal,0
+21727,pool,Normal,0
+3983,pool,Normal,0
+1617,pool,Normal,0
+766,pool,Normal,0
+912,pool,Normal,0
+17894,pool,Normal,0
+25280,pool,Normal,0
+14619,pool,Normal,0
+21132,pool,Normal,0
+10362,pool,Normal,0
+10270,pool,Normal,0
+4434,pool,Normal,0
+25016,pool,Normal,0
+16531,pool,Normal,0
+24969,pool,Normal,0
+14392,pool,Normal,0
+4533,pool,Normal,0
+13002,pool,Normal,0
+19406,pool,Normal,0
+12020,pool,Normal,0
+6728,pool,Normal,0
+4926,pool,Normal,0
+2062,pool,Normal,0
+21342,pool,Normal,0
+8864,pool,Normal,0
+19177,pool,Normal,0
+21062,pool,Normal,0
+22575,pool,Normal,0
+1936,pool,Normal,0
+10661,pool,Normal,0
+4157,pool,Normal,0
+9600,pool,Normal,0
+11966,pool,Normal,0
+7851,pool,Normal,0
+9444,pool,Normal,0
+18149,pool,Normal,0
+13253,pool,Normal,0
+17011,pool,Normal,0
+12154,pool,Normal,0
+8665,pool,Normal,0
+181,pool,Normal,0
+2605,pool,Normal,0
+17702,pool,Normal,0
+23973,pool,Normal,0
+13602,pool,Normal,0
+5416,pool,Normal,0
+4682,pool,Normal,0
+2434,pool,Normal,0
+5408,pool,Normal,0
+22426,pool,Normal,0
+669,pool,Normal,0
+6683,pool,Normal,0
+22183,pool,Normal,0
+10112,pool,Normal,0
+22212,pool,Normal,0
+5824,pool,Normal,0
+4353,pool,Normal,0
+25403,pool,Normal,0
+24916,pool,Normal,0
+15158,pool,Normal,0
+22360,pool,Normal,0
+23222,pool,Normal,0
+9286,pool,Normal,0
+18077,pool,Normal,0
+10132,pool,Normal,0
+14228,pool,Normal,0
+18143,pool,Normal,0
+6465,pool,Normal,0
+17731,pool,Normal,0
+3894,pool,Normal,0
+8531,pool,Normal,0
+8390,pool,Normal,0
+26029,pool,Normal,0
+2157,pool,Normal,0
+10066,pool,Normal,0
+5165,pool,Normal,0
+18539,pool,Normal,0
+15429,pool,Normal,0
+2042,pool,Normal,0
+12035,pool,Normal,0
+4987,pool,Normal,0
+11284,pool,Normal,0
+1821,pool,Normal,0
+3052,pool,Normal,0
+23610,pool,Normal,0
+10435,pool,Normal,0
+17900,pool,Normal,0
+18078,pool,Normal,0
+2177,pool,Normal,0
+1941,pool,Normal,0
+6536,pool,Normal,0
+773,pool,Normal,0
+10379,pool,Normal,0
+20116,pool,Normal,0
+784,pool,Normal,0
+10005,pool,Normal,0
+12437,pool,Normal,0
+4222,pool,Normal,0
+5185,pool,Normal,0
+10135,pool,Normal,0
+13666,pool,Normal,0
+24561,pool,Normal,0
+18811,pool,Normal,0
+21912,pool,Normal,0
+15196,pool,Normal,0
+7818,pool,Normal,0
+8979,pool,Normal,0
+9459,pool,Normal,0
+1644,pool,Normal,0
+9380,pool,Normal,0
+20426,pool,Normal,0
+20981,pool,Normal,0
+4617,pool,Normal,0
+21316,pool,Normal,0
+1854,pool,Normal,0
+17254,pool,Normal,0
+25335,pool,Normal,0
+11371,pool,Normal,0
+2410,pool,Normal,0
+17210,pool,Normal,0
+25749,pool,Normal,0
+5133,pool,Normal,0
+13779,pool,Normal,0
+553,pool,Normal,0
+4988,pool,Normal,0
+16418,pool,Normal,0
+1611,pool,Normal,0
+3068,pool,Normal,0
+25499,pool,Normal,0
+17471,pool,Normal,0
+612,pool,Normal,0
+18686,pool,Normal,0
+18981,pool,Normal,0
+23343,pool,Normal,0
+3972,pool,Normal,0
+18326,pool,Normal,0
+15605,pool,Normal,0
+5456,pool,Normal,0
+20608,pool,Normal,0
+1348,pool,Normal,0
+17363,pool,Normal,0
+17024,pool,Normal,0
+18378,pool,Normal,0
+21030,pool,Normal,0
+1334,pool,Normal,0
+17153,pool,Normal,0
+24551,pool,Normal,0
+24675,pool,Normal,0
+15634,pool,Normal,0
+5615,pool,Normal,0
+3875,pool,Normal,0
+12345,pool,Normal,0
+904,pool,Normal,0
+4929,pool,Normal,0
+19435,pool,Normal,0
+4654,pool,Normal,0
+17174,pool,Normal,0
+4015,pool,Normal,0
+19897,pool,Normal,0
+4125,pool,Normal,0
+21580,pool,Normal,0
+2293,pool,Normal,0
+8534,pool,Normal,0
+13615,pool,Normal,0
+23571,pool,Normal,0
+21215,pool,Normal,0
+11717,pool,Normal,0
+13397,pool,Normal,0
+3034,pool,Normal,0
+14135,pool,Normal,0
+2317,pool,Normal,0
+10149,pool,Normal,0
+14015,pool,Normal,0
+16692,pool,Normal,0
+8094,pool,Normal,0
+24659,pool,Normal,0
+20014,pool,Normal,0
+15272,pool,Normal,0
+21119,pool,Normal,0
+22887,pool,Normal,0
+25819,pool,Normal,0
+20121,pool,Normal,0
+1193,pool,Normal,0
+11720,pool,Normal,0
+11572,pool,Normal,0
+21270,pool,Normal,0
+15703,pool,Normal,0
+8220,pool,Normal,0
+15448,pool,Normal,0
+17720,pool,Normal,0
+20898,pool,Normal,0
+7274,pool,Normal,0
+785,pool,Normal,0
+7138,pool,Normal,0
+6996,pool,Normal,0
+20862,pool,Normal,0
+17554,pool,Normal,0
+19590,pool,Normal,0
+8331,pool,Normal,0
+6565,pool,Normal,0
+15499,pool,Normal,0
+14998,pool,Normal,0
+1225,pool,Normal,0
+12820,pool,Normal,0
+8980,pool,Normal,0
+24275,pool,Normal,0
+11541,pool,Normal,0
+1305,pool,Normal,0
+17048,pool,Normal,0
+25617,pool,Normal,0
+2525,pool,Normal,0
+6452,pool,Normal,0
+36738,pool,Dos/DDos,1
+28494,pool,Dos/DDos,1
+50795,pool,Dos/DDos,1
+48309,pool,Dos/DDos,1
+27963,pool,Dos/DDos,1
+47594,pool,Dos/DDos,1
+52198,pool,Dos/DDos,1
+39602,pool,Dos/DDos,1
+30239,pool,Dos/DDos,1
+29834,pool,Dos/DDos,1
+28752,pool,Dos/DDos,1
+29736,pool,Dos/DDos,1
+33523,pool,Dos/DDos,1
+40345,pool,Dos/DDos,1
+43821,pool,Dos/DDos,1
+33725,pool,Dos/DDos,1
+44889,pool,Dos/DDos,1
+50846,pool,Dos/DDos,1
+34982,pool,Dos/DDos,1
+51302,pool,Dos/DDos,1
+37755,pool,Dos/DDos,1
+29103,pool,Dos/DDos,1
+50539,pool,Dos/DDos,1
+45946,pool,Dos/DDos,1
+39148,pool,Dos/DDos,1
+41556,pool,Dos/DDos,1
+41051,pool,Dos/DDos,1
+36895,pool,Dos/DDos,1
+40923,pool,Dos/DDos,1
+45910,pool,Dos/DDos,1
+47497,pool,Dos/DDos,1
+31899,pool,Dos/DDos,1
+31195,pool,Dos/DDos,1
+44353,pool,Dos/DDos,1
+39540,pool,Dos/DDos,1
+28544,pool,Dos/DDos,1
+29551,pool,Dos/DDos,1
+31230,pool,Dos/DDos,1
+37400,pool,Dos/DDos,1
+39263,pool,Dos/DDos,1
+39110,pool,Dos/DDos,1
+51911,pool,Dos/DDos,1
+26441,pool,Dos/DDos,1
+45766,pool,Dos/DDos,1
+43540,pool,Dos/DDos,1
+41941,pool,Dos/DDos,1
+41683,pool,Dos/DDos,1
+38246,pool,Dos/DDos,1
+32148,pool,Dos/DDos,1
+31706,pool,Dos/DDos,1
+46469,pool,Dos/DDos,1
+30405,pool,Dos/DDos,1
+49847,pool,Dos/DDos,1
+37501,pool,Dos/DDos,1
+30082,pool,Dos/DDos,1
+37389,pool,Dos/DDos,1
+46673,pool,Dos/DDos,1
+38771,pool,Dos/DDos,1
+37320,pool,Dos/DDos,1
+39294,pool,Dos/DDos,1
+34287,pool,Dos/DDos,1
+28289,pool,Dos/DDos,1
+32681,pool,Dos/DDos,1
+49859,pool,Dos/DDos,1
+48345,pool,Dos/DDos,1
+39699,pool,Dos/DDos,1
+30431,pool,Dos/DDos,1
+43438,pool,Dos/DDos,1
+47480,pool,Dos/DDos,1
+39764,pool,Dos/DDos,1
+40148,pool,Dos/DDos,1
+35705,pool,Dos/DDos,1
+37049,pool,Dos/DDos,1
+40729,pool,Dos/DDos,1
+43642,pool,Dos/DDos,1
+50930,pool,Dos/DDos,1
+47394,pool,Dos/DDos,1
+51491,pool,Dos/DDos,1
+45475,pool,Dos/DDos,1
+34337,pool,Dos/DDos,1
+43013,pool,Dos/DDos,1
+45710,pool,Dos/DDos,1
+29169,pool,Dos/DDos,1
+49340,pool,Dos/DDos,1
+29990,pool,Dos/DDos,1
+28524,pool,Dos/DDos,1
+47268,pool,Dos/DDos,1
+47424,pool,Dos/DDos,1
+30351,pool,Dos/DDos,1
+31020,pool,Dos/DDos,1
+52180,pool,Dos/DDos,1
+34789,pool,Dos/DDos,1
+29874,pool,Dos/DDos,1
+45424,pool,Dos/DDos,1
+27337,pool,Dos/DDos,1
+33700,pool,Dos/DDos,1
+46793,pool,Dos/DDos,1
+35741,pool,Dos/DDos,1
+39737,pool,Dos/DDos,1
+33268,pool,Dos/DDos,1
+41272,pool,Dos/DDos,1
+43677,pool,Dos/DDos,1
+39113,pool,Dos/DDos,1
+39245,pool,Dos/DDos,1
+31936,pool,Dos/DDos,1
+40496,pool,Dos/DDos,1
+29415,pool,Dos/DDos,1
+46781,pool,Dos/DDos,1
+31283,pool,Dos/DDos,1
+37535,pool,Dos/DDos,1
+34120,pool,Dos/DDos,1
+30725,pool,Dos/DDos,1
+48390,pool,Dos/DDos,1
+49951,pool,Dos/DDos,1
+42678,pool,Dos/DDos,1
+43589,pool,Dos/DDos,1
+28662,pool,Dos/DDos,1
+32805,pool,Dos/DDos,1
+46052,pool,Dos/DDos,1
+42421,pool,Dos/DDos,1
+34366,pool,Dos/DDos,1
+36888,pool,Dos/DDos,1
+44726,pool,Dos/DDos,1
+27734,pool,Dos/DDos,1
+30919,pool,Dos/DDos,1
+46776,pool,Dos/DDos,1
+33152,pool,Dos/DDos,1
+28390,pool,Dos/DDos,1
+47522,pool,Dos/DDos,1
+32521,pool,Dos/DDos,1
+46491,pool,Dos/DDos,1
+46415,pool,Dos/DDos,1
+47961,pool,Dos/DDos,1
+32306,pool,Dos/DDos,1
+29592,pool,Dos/DDos,1
+26383,pool,Dos/DDos,1
+30038,pool,Dos/DDos,1
+44473,pool,Dos/DDos,1
+33926,pool,Dos/DDos,1
+42605,pool,Dos/DDos,1
+27862,pool,Dos/DDos,1
+39728,pool,Dos/DDos,1
+44632,pool,Dos/DDos,1
+27434,pool,Dos/DDos,1
+29698,pool,Dos/DDos,1
+29765,pool,Dos/DDos,1
+35311,pool,Dos/DDos,1
+32826,pool,Dos/DDos,1
+38417,pool,Dos/DDos,1
+43506,pool,Dos/DDos,1
+44190,pool,Dos/DDos,1
+45888,pool,Dos/DDos,1
+42925,pool,Dos/DDos,1
+38188,pool,Dos/DDos,1
+29587,pool,Dos/DDos,1
+40239,pool,Dos/DDos,1
+35904,pool,Dos/DDos,1
+34857,pool,Dos/DDos,1
+37201,pool,Dos/DDos,1
+33618,pool,Dos/DDos,1
+29335,pool,Dos/DDos,1
+39249,pool,Dos/DDos,1
+41258,pool,Dos/DDos,1
+51827,pool,Dos/DDos,1
+40049,pool,Dos/DDos,1
+28820,pool,Dos/DDos,1
+33433,pool,Dos/DDos,1
+36709,pool,Dos/DDos,1
+26747,pool,Dos/DDos,1
+45295,pool,Dos/DDos,1
+37896,pool,Dos/DDos,1
+43855,pool,Dos/DDos,1
+37997,pool,Dos/DDos,1
+30019,pool,Dos/DDos,1
+27762,pool,Dos/DDos,1
+35475,pool,Dos/DDos,1
+48049,pool,Dos/DDos,1
+41027,pool,Dos/DDos,1
+51141,pool,Dos/DDos,1
+39996,pool,Dos/DDos,1
+39691,pool,Dos/DDos,1
+38548,pool,Dos/DDos,1
+28671,pool,Dos/DDos,1
+44231,pool,Dos/DDos,1
+28461,pool,Dos/DDos,1
+41573,pool,Dos/DDos,1
+33227,pool,Dos/DDos,1
+28115,pool,Dos/DDos,1
+47070,pool,Dos/DDos,1
+29581,pool,Dos/DDos,1
+35421,pool,Dos/DDos,1
+36866,pool,Dos/DDos,1
+50030,pool,Dos/DDos,1
+51167,pool,Dos/DDos,1
+41785,pool,Dos/DDos,1
+32185,pool,Dos/DDos,1
+29822,pool,Dos/DDos,1
+34532,pool,Dos/DDos,1
+48706,pool,Dos/DDos,1
+44908,pool,Dos/DDos,1
+49618,pool,Dos/DDos,1
+51019,pool,Dos/DDos,1
+47730,pool,Dos/DDos,1
+51308,pool,Dos/DDos,1
+42776,pool,Dos/DDos,1
+42617,pool,Dos/DDos,1
+38495,pool,Dos/DDos,1
+34063,pool,Dos/DDos,1
+34277,pool,Dos/DDos,1
+37243,pool,Dos/DDos,1
+34149,pool,Dos/DDos,1
+31135,pool,Dos/DDos,1
+42173,pool,Dos/DDos,1
+32120,pool,Dos/DDos,1
+42746,pool,Dos/DDos,1
+45047,pool,Dos/DDos,1
+50107,pool,Dos/DDos,1
+32360,pool,Dos/DDos,1
+51182,pool,Dos/DDos,1
+33717,pool,Dos/DDos,1
+38576,pool,Dos/DDos,1
+48544,pool,Dos/DDos,1
+31984,pool,Dos/DDos,1
+34357,pool,Dos/DDos,1
+41354,pool,Dos/DDos,1
+37654,pool,Dos/DDos,1
+27665,pool,Dos/DDos,1
+44204,pool,Dos/DDos,1
+28423,pool,Dos/DDos,1
+32967,pool,Dos/DDos,1
+42067,pool,Dos/DDos,1
+29062,pool,Dos/DDos,1
+43837,pool,Dos/DDos,1
+51788,pool,Dos/DDos,1
+51753,pool,Dos/DDos,1
+28849,pool,Dos/DDos,1
+48980,pool,Dos/DDos,1
+44668,pool,Dos/DDos,1
+28990,pool,Dos/DDos,1
+28135,pool,Dos/DDos,1
+50463,pool,Dos/DDos,1
+47700,pool,Dos/DDos,1
+41675,pool,Dos/DDos,1
+46526,pool,Dos/DDos,1
+39306,pool,Dos/DDos,1
+33189,pool,Dos/DDos,1
+49706,pool,Dos/DDos,1
+38611,pool,Dos/DDos,1
+33610,pool,Dos/DDos,1
+40123,pool,Dos/DDos,1
+30738,pool,Dos/DDos,1
+39041,pool,Dos/DDos,1
+32982,pool,Dos/DDos,1
+42553,pool,Dos/DDos,1
+49496,pool,Dos/DDos,1
+43265,pool,Dos/DDos,1
+38920,pool,Dos/DDos,1
+31065,pool,Dos/DDos,1
+39814,pool,Dos/DDos,1
+36739,pool,Dos/DDos,1
+29054,pool,Dos/DDos,1
+31726,pool,Dos/DDos,1
+51427,pool,Dos/DDos,1
+45671,pool,Dos/DDos,1
+40195,pool,Dos/DDos,1
+39175,pool,Dos/DDos,1
+28230,pool,Dos/DDos,1
+43426,pool,Dos/DDos,1
+49578,pool,Dos/DDos,1
+41471,pool,Dos/DDos,1
+39470,pool,Dos/DDos,1
+44166,pool,Dos/DDos,1
+43990,pool,Dos/DDos,1
+30475,pool,Dos/DDos,1
+49154,pool,Dos/DDos,1
+29799,pool,Dos/DDos,1
+34701,pool,Dos/DDos,1
+45901,pool,Dos/DDos,1
+40677,pool,Dos/DDos,1
+44960,pool,Dos/DDos,1
+30623,pool,Dos/DDos,1
+39253,pool,Dos/DDos,1
+41972,pool,Dos/DDos,1
+34806,pool,Dos/DDos,1
+30099,pool,Dos/DDos,1
+50622,pool,Dos/DDos,1
+27747,pool,Dos/DDos,1
+34212,pool,Dos/DDos,1
+46852,pool,Dos/DDos,1
+49078,pool,Dos/DDos,1
+44519,pool,Dos/DDos,1
+43593,pool,Dos/DDos,1
+26890,pool,Dos/DDos,1
+52145,pool,Dos/DDos,1
+47832,pool,Dos/DDos,1
+40392,pool,Dos/DDos,1
+33058,pool,Dos/DDos,1
+28652,pool,Dos/DDos,1
+43867,pool,Dos/DDos,1
+46657,pool,Dos/DDos,1
+31200,pool,Dos/DDos,1
+30166,pool,Dos/DDos,1
+44373,pool,Dos/DDos,1
+42817,pool,Dos/DDos,1
+30584,pool,Dos/DDos,1
+44386,pool,Dos/DDos,1
+47593,pool,Dos/DDos,1
+32000,pool,Dos/DDos,1
+45196,pool,Dos/DDos,1
+48795,pool,Dos/DDos,1
+39385,pool,Dos/DDos,1
+32501,pool,Dos/DDos,1
+40379,pool,Dos/DDos,1
+32810,pool,Dos/DDos,1
+27127,pool,Dos/DDos,1
+27914,pool,Dos/DDos,1
+27309,pool,Dos/DDos,1
+48391,pool,Dos/DDos,1
+39977,pool,Dos/DDos,1
+36894,pool,Dos/DDos,1
+51152,pool,Dos/DDos,1
+47859,pool,Dos/DDos,1
+26746,pool,Dos/DDos,1
+49793,pool,Dos/DDos,1
+37458,pool,Dos/DDos,1
+29382,pool,Dos/DDos,1
+41379,pool,Dos/DDos,1
+47275,pool,Dos/DDos,1
+48940,pool,Dos/DDos,1
+28232,pool,Dos/DDos,1
+46903,pool,Dos/DDos,1
+51071,pool,Dos/DDos,1
+46209,pool,Dos/DDos,1
+49513,pool,Dos/DDos,1
+38588,pool,Dos/DDos,1
+32646,pool,Dos/DDos,1
+49761,pool,Dos/DDos,1
+51156,pool,Dos/DDos,1
+27487,pool,Dos/DDos,1
+41783,pool,Dos/DDos,1
+45972,pool,Dos/DDos,1
+32124,pool,Dos/DDos,1
+48083,pool,Dos/DDos,1
+30143,pool,Dos/DDos,1
+43456,pool,Dos/DDos,1
+42311,pool,Dos/DDos,1
+47550,pool,Dos/DDos,1
+38804,pool,Dos/DDos,1
+31865,pool,Dos/DDos,1
+28493,pool,Dos/DDos,1
+44660,pool,Dos/DDos,1
+49551,pool,Dos/DDos,1
+48925,pool,Dos/DDos,1
+49240,pool,Dos/DDos,1
+36911,pool,Dos/DDos,1
+28896,pool,Dos/DDos,1
+51037,pool,Dos/DDos,1
+50376,pool,Dos/DDos,1
+39229,pool,Dos/DDos,1
+47878,pool,Dos/DDos,1
+39636,pool,Dos/DDos,1
+34356,pool,Dos/DDos,1
+47475,pool,Dos/DDos,1
+50240,pool,Dos/DDos,1
+37562,pool,Dos/DDos,1
+49356,pool,Dos/DDos,1
+40334,pool,Dos/DDos,1
+45472,pool,Dos/DDos,1
+46698,pool,Dos/DDos,1
+49931,pool,Dos/DDos,1
+44242,pool,Dos/DDos,1
+43904,pool,Dos/DDos,1
+27795,pool,Dos/DDos,1
+34076,pool,Dos/DDos,1
+51077,pool,Dos/DDos,1
+42294,pool,Dos/DDos,1
+36149,pool,Dos/DDos,1
+37242,pool,Dos/DDos,1
+44937,pool,Dos/DDos,1
+30468,pool,Dos/DDos,1
+44290,pool,Dos/DDos,1
+47916,pool,Dos/DDos,1
+48060,pool,Dos/DDos,1
+41737,pool,Dos/DDos,1
+36013,pool,Dos/DDos,1
+34201,pool,Dos/DDos,1
+46357,pool,Dos/DDos,1
+35798,pool,Dos/DDos,1
+51430,pool,Dos/DDos,1
+33878,pool,Dos/DDos,1
+28739,pool,Dos/DDos,1
+42291,pool,Dos/DDos,1
+43184,pool,Dos/DDos,1
+29036,pool,Dos/DDos,1
+28925,pool,Dos/DDos,1
+48444,pool,Dos/DDos,1
+36366,pool,Dos/DDos,1
+63241,pool,PortScan,1
+68268,pool,PortScan,1
+60749,pool,PortScan,1
+72587,pool,PortScan,1
+57514,pool,PortScan,1
+69180,pool,PortScan,1
+73617,pool,PortScan,1
+72540,pool,PortScan,1
+70233,pool,PortScan,1
+69043,pool,PortScan,1
+65869,pool,PortScan,1
+54040,pool,PortScan,1
+67924,pool,PortScan,1
+70466,pool,PortScan,1
+69057,pool,PortScan,1
+72409,pool,PortScan,1
+56427,pool,PortScan,1
+63101,pool,PortScan,1
+70359,pool,PortScan,1
+56216,pool,PortScan,1
+57350,pool,PortScan,1
+62916,pool,PortScan,1
+59680,pool,PortScan,1
+55548,pool,PortScan,1
+65643,pool,PortScan,1
+75577,pool,PortScan,1
+71379,pool,PortScan,1
+67257,pool,PortScan,1
+65024,pool,PortScan,1
+60150,pool,PortScan,1
+59700,pool,PortScan,1
+69425,pool,PortScan,1
+76579,pool,PortScan,1
+54561,pool,PortScan,1
+72980,pool,PortScan,1
+75881,pool,PortScan,1
+56955,pool,PortScan,1
+55182,pool,PortScan,1
+53250,pool,PortScan,1
+68415,pool,PortScan,1
+61826,pool,PortScan,1
+57910,pool,PortScan,1
+53732,pool,PortScan,1
+62231,pool,PortScan,1
+64953,pool,PortScan,1
+75214,pool,PortScan,1
+69283,pool,PortScan,1
+59834,pool,PortScan,1
+73072,pool,PortScan,1
+76614,pool,PortScan,1
+54208,pool,PortScan,1
+53392,pool,PortScan,1
+53921,pool,PortScan,1
+71445,pool,PortScan,1
+75643,pool,PortScan,1
+72549,pool,PortScan,1
+73969,pool,PortScan,1
+53994,pool,PortScan,1
+67965,pool,PortScan,1
+65636,pool,PortScan,1
+54337,pool,PortScan,1
+59957,pool,PortScan,1
+55821,pool,PortScan,1
+63182,pool,PortScan,1
+68191,pool,PortScan,1
+69917,pool,PortScan,1
+57450,pool,PortScan,1
+58238,pool,PortScan,1
+57027,pool,PortScan,1
+59334,pool,PortScan,1
+76725,pool,PortScan,1
+71556,pool,PortScan,1
+62770,pool,PortScan,1
+72975,pool,PortScan,1
+76133,pool,PortScan,1
+65159,pool,PortScan,1
+71683,pool,PortScan,1
+74663,pool,PortScan,1
+71701,pool,PortScan,1
+74037,pool,PortScan,1
+73091,pool,PortScan,1
+52872,pool,PortScan,1
+69873,pool,PortScan,1
+76985,pool,PortScan,1
+54449,pool,PortScan,1
+70746,pool,PortScan,1
+72914,pool,PortScan,1
+64265,pool,PortScan,1
+59311,pool,PortScan,1
+59920,pool,PortScan,1
+57183,pool,PortScan,1
+60811,pool,PortScan,1
+72911,pool,PortScan,1
+67519,pool,PortScan,1
+54791,pool,PortScan,1
+52550,pool,PortScan,1
+55266,pool,PortScan,1
+58313,pool,PortScan,1
+65274,pool,PortScan,1
+77061,pool,PortScan,1
+65920,pool,PortScan,1
+61443,pool,PortScan,1
+69385,pool,PortScan,1
+52529,pool,PortScan,1
+77454,pool,PortScan,1
+65913,pool,PortScan,1
+70603,pool,PortScan,1
+61731,pool,PortScan,1
+65127,pool,PortScan,1
+69809,pool,PortScan,1
+69532,pool,PortScan,1
+60694,pool,PortScan,1
+70234,pool,PortScan,1
+52346,pool,PortScan,1
+59948,pool,PortScan,1
+54317,pool,PortScan,1
+70636,pool,PortScan,1
+71406,pool,PortScan,1
+65111,pool,PortScan,1
+74459,pool,PortScan,1
+75264,pool,PortScan,1
+72486,pool,PortScan,1
+71544,pool,PortScan,1
+57807,pool,PortScan,1
+68605,pool,PortScan,1
+76200,pool,PortScan,1
+76571,pool,PortScan,1
+62115,pool,PortScan,1
+55005,pool,PortScan,1
+74376,pool,PortScan,1
+62513,pool,PortScan,1
+68797,pool,PortScan,1
+76003,pool,PortScan,1
+73466,pool,PortScan,1
+61444,pool,PortScan,1
+63343,pool,PortScan,1
+75220,pool,PortScan,1
+54981,pool,PortScan,1
+63623,pool,PortScan,1
+75657,pool,PortScan,1
+75543,pool,PortScan,1
+63488,pool,PortScan,1
+58028,pool,PortScan,1
+70572,pool,PortScan,1
+74871,pool,PortScan,1
+72108,pool,PortScan,1
+65611,pool,PortScan,1
+65670,pool,PortScan,1
+73779,pool,PortScan,1
+59383,pool,PortScan,1
+70580,pool,PortScan,1
+65682,pool,PortScan,1
+55465,pool,PortScan,1
+65797,pool,PortScan,1
+72249,pool,PortScan,1
+69379,pool,PortScan,1
+71585,pool,PortScan,1
+66166,pool,PortScan,1
+53860,pool,PortScan,1
+77534,pool,PortScan,1
+58417,pool,PortScan,1
+66804,pool,PortScan,1
+55097,pool,PortScan,1
+55687,pool,PortScan,1
+53583,pool,PortScan,1
+75824,pool,PortScan,1
+56516,pool,PortScan,1
+61131,pool,PortScan,1
+74489,pool,PortScan,1
+76371,pool,PortScan,1
+53709,pool,PortScan,1
+63478,pool,PortScan,1
+73784,pool,PortScan,1
+69669,pool,PortScan,1
+57333,pool,PortScan,1
+62719,pool,PortScan,1
+62987,pool,PortScan,1
+73229,pool,PortScan,1
+56107,pool,PortScan,1
+72356,pool,PortScan,1
+61227,pool,PortScan,1
+59218,pool,PortScan,1
+76558,pool,PortScan,1
+72557,pool,PortScan,1
+73791,pool,PortScan,1
+58124,pool,PortScan,1
+67324,pool,PortScan,1
+64917,pool,PortScan,1
+62608,pool,PortScan,1
+77099,pool,PortScan,1
+68953,pool,PortScan,1
+54559,pool,PortScan,1
+66694,pool,PortScan,1
+66778,pool,PortScan,1
+62023,pool,PortScan,1
+52403,pool,PortScan,1
+56654,pool,PortScan,1
+69972,pool,PortScan,1
+60580,pool,PortScan,1
+66398,pool,PortScan,1
+52251,pool,PortScan,1
+52857,pool,PortScan,1
+70749,pool,PortScan,1
+67787,pool,PortScan,1
+66168,pool,PortScan,1
+58634,pool,PortScan,1
+63407,pool,PortScan,1
+57509,pool,PortScan,1
+55125,pool,PortScan,1
+72200,pool,PortScan,1
+66045,pool,PortScan,1
+72479,pool,PortScan,1
+54968,pool,PortScan,1
+76358,pool,PortScan,1
+64888,pool,PortScan,1
+55983,pool,PortScan,1
+66249,pool,PortScan,1
+65784,pool,PortScan,1
+62947,pool,PortScan,1
+53497,pool,PortScan,1
+61981,pool,PortScan,1
+56996,pool,PortScan,1
+74970,pool,PortScan,1
+77295,pool,PortScan,1
+60045,pool,PortScan,1
+65076,pool,PortScan,1
+52733,pool,PortScan,1
+58331,pool,PortScan,1
+75254,pool,PortScan,1
+60978,pool,PortScan,1
+59803,pool,PortScan,1
+66995,pool,PortScan,1
+54142,pool,PortScan,1
+68192,pool,PortScan,1
+66469,pool,PortScan,1
+65931,pool,PortScan,1
+59807,pool,PortScan,1
+61964,pool,PortScan,1
+68729,pool,PortScan,1
+75913,pool,PortScan,1
+58402,pool,PortScan,1
+65777,pool,PortScan,1
+55979,pool,PortScan,1
+69082,pool,PortScan,1
+72178,pool,PortScan,1
+52421,pool,PortScan,1
+65918,pool,PortScan,1
+53489,pool,PortScan,1
+69266,pool,PortScan,1
+76154,pool,PortScan,1
+77416,pool,PortScan,1
+56947,pool,PortScan,1
+56201,pool,PortScan,1
+59428,pool,PortScan,1
+74592,pool,PortScan,1
+62651,pool,PortScan,1
+62007,pool,PortScan,1
+56638,pool,PortScan,1
+58869,pool,PortScan,1
+64819,pool,PortScan,1
+61210,pool,PortScan,1
+67091,pool,PortScan,1
+67480,pool,PortScan,1
+70865,pool,PortScan,1
+71441,pool,PortScan,1
+63686,pool,PortScan,1
+70587,pool,PortScan,1
+63914,pool,PortScan,1
+57314,pool,PortScan,1
+63089,pool,PortScan,1
+58227,pool,PortScan,1
+67208,pool,PortScan,1
+55453,pool,PortScan,1
+68533,pool,PortScan,1
+73052,pool,PortScan,1
+62746,pool,PortScan,1
+75468,pool,PortScan,1
+73760,pool,PortScan,1
+72605,pool,PortScan,1
+75069,pool,PortScan,1
+54409,pool,PortScan,1
+63535,pool,PortScan,1
+72963,pool,PortScan,1
+59241,pool,PortScan,1
+59281,pool,PortScan,1
+60547,pool,PortScan,1
+60925,pool,PortScan,1
+55718,pool,PortScan,1
+55067,pool,PortScan,1
+68697,pool,PortScan,1
+54869,pool,PortScan,1
+56452,pool,PortScan,1
+58122,pool,PortScan,1
+66580,pool,PortScan,1
+56139,pool,PortScan,1
+62287,pool,PortScan,1
+62138,pool,PortScan,1
+60545,pool,PortScan,1
+60680,pool,PortScan,1
+71705,pool,PortScan,1
+67561,pool,PortScan,1
+59924,pool,PortScan,1
+62239,pool,PortScan,1
+73377,pool,PortScan,1
+76720,pool,PortScan,1
+53118,pool,PortScan,1
+63366,pool,PortScan,1
+61553,pool,PortScan,1
+62492,pool,PortScan,1
+73045,pool,PortScan,1
+77423,pool,PortScan,1
+69241,pool,PortScan,1
+57360,pool,PortScan,1
+64364,pool,PortScan,1
+64027,pool,PortScan,1
+57682,pool,PortScan,1
+54061,pool,PortScan,1
+61314,pool,PortScan,1
+52254,pool,PortScan,1
+69545,pool,PortScan,1
+72572,pool,PortScan,1
+64456,pool,PortScan,1
+71326,pool,PortScan,1
+67580,pool,PortScan,1
+69782,pool,PortScan,1
+64753,pool,PortScan,1
+58142,pool,PortScan,1
+54959,pool,PortScan,1
+53556,pool,PortScan,1
+56280,pool,PortScan,1
+68451,pool,PortScan,1
+69643,pool,PortScan,1
+65924,pool,PortScan,1
+53867,pool,PortScan,1
+69500,pool,PortScan,1
+71879,pool,PortScan,1
+55419,pool,PortScan,1
+59412,pool,PortScan,1
+59647,pool,PortScan,1
+70832,pool,PortScan,1
+75293,pool,PortScan,1
+63078,pool,PortScan,1
+65715,pool,PortScan,1
+56173,pool,PortScan,1
+67634,pool,PortScan,1
+61232,pool,PortScan,1
+71048,pool,PortScan,1
+63422,pool,PortScan,1
+63743,pool,PortScan,1
+75613,pool,PortScan,1
+68965,pool,PortScan,1
+65221,pool,PortScan,1
+60655,pool,PortScan,1
+72730,pool,PortScan,1
+69649,pool,PortScan,1
+70770,pool,PortScan,1
+68091,pool,PortScan,1
+64669,pool,PortScan,1
+77604,pool,PortScan,1
+59649,pool,PortScan,1
+66945,pool,PortScan,1
+69461,pool,PortScan,1
+62747,pool,PortScan,1
+53096,pool,PortScan,1
+52416,pool,PortScan,1
+63646,pool,PortScan,1
+55316,pool,PortScan,1
+61811,pool,PortScan,1
+60392,pool,PortScan,1
+59336,pool,PortScan,1
+68798,pool,PortScan,1
+66050,pool,PortScan,1
+71027,pool,PortScan,1
+77210,pool,PortScan,1
+74734,pool,PortScan,1
+76773,pool,PortScan,1
+67096,pool,PortScan,1
+63454,pool,PortScan,1
+57100,pool,PortScan,1
+57473,pool,PortScan,1
+70795,pool,PortScan,1
+70762,pool,PortScan,1
+75791,pool,PortScan,1
+63221,pool,PortScan,1
+57713,pool,PortScan,1
+64407,pool,PortScan,1
+52654,pool,PortScan,1
+78473,pool,Brute Force,1
+80706,pool,Brute Force,1
+82037,pool,Brute Force,1
+81449,pool,Brute Force,1
+80290,pool,Brute Force,1
+84123,pool,Brute Force,1
+87846,pool,Brute Force,1
+82224,pool,Brute Force,1
+86849,pool,Brute Force,1
+77690,pool,Brute Force,1
+80271,pool,Brute Force,1
+81257,pool,Brute Force,1
+80781,pool,Brute Force,1
+82165,pool,Brute Force,1
+77792,pool,Brute Force,1
+82649,pool,Brute Force,1
+86216,pool,Brute Force,1
+78158,pool,Brute Force,1
+87599,pool,Brute Force,1
+77896,pool,Brute Force,1
+87669,pool,Brute Force,1
+84920,pool,Brute Force,1
+77737,pool,Brute Force,1
+79401,pool,Brute Force,1
+82093,pool,Brute Force,1
+82631,pool,Brute Force,1
+85482,pool,Brute Force,1
+84861,pool,Brute Force,1
+82469,pool,Brute Force,1
+82566,pool,Brute Force,1
+81114,pool,Brute Force,1
+82488,pool,Brute Force,1
+84690,pool,Brute Force,1
+78649,pool,Brute Force,1
+79316,pool,Brute Force,1
+85033,pool,Brute Force,1
+78498,pool,Brute Force,1
+80182,pool,Brute Force,1
+78754,pool,Brute Force,1
+77897,pool,Brute Force,1
+85388,pool,Brute Force,1
+85052,pool,Brute Force,1
+86612,pool,Brute Force,1
+85600,pool,Brute Force,1
+87008,pool,Brute Force,1
+83606,pool,Brute Force,1
+85973,pool,Brute Force,1
+86907,pool,Brute Force,1
+81198,pool,Brute Force,1
+79483,pool,Brute Force,1
+81620,pool,Brute Force,1
+82296,pool,Brute Force,1
+78369,pool,Brute Force,1
+85004,pool,Brute Force,1
+84459,pool,Brute Force,1
+79421,pool,Brute Force,1
+80162,pool,Brute Force,1
+80528,pool,Brute Force,1
+82596,pool,Brute Force,1
+81553,pool,Brute Force,1
+78921,pool,Brute Force,1
+80557,pool,Brute Force,1
+83845,pool,Brute Force,1
+85971,pool,Brute Force,1
+83808,pool,Brute Force,1
+83740,pool,Brute Force,1
+85025,pool,Brute Force,1
+84066,pool,Brute Force,1
+83923,pool,Brute Force,1
+87509,pool,Brute Force,1
+78248,pool,Brute Force,1
+77796,pool,Brute Force,1
+79189,pool,Brute Force,1
+77686,pool,Brute Force,1
+84383,pool,Brute Force,1
+79446,pool,Brute Force,1
+79067,pool,Brute Force,1
+82753,pool,Brute Force,1
+84493,pool,Brute Force,1
+79203,pool,Brute Force,1
+79115,pool,Brute Force,1
+82075,pool,Brute Force,1
+83550,pool,Brute Force,1
+80962,pool,Brute Force,1
+86748,pool,Brute Force,1
+87809,pool,Brute Force,1
+78626,pool,Brute Force,1
+78966,pool,Brute Force,1
+78786,pool,Brute Force,1
+87140,pool,Brute Force,1
+86422,pool,Brute Force,1
+83181,pool,Brute Force,1
+80467,pool,Brute Force,1
+84919,pool,Brute Force,1
+80420,pool,Brute Force,1
+84688,pool,Brute Force,1
+78117,pool,Brute Force,1
+84821,pool,Brute Force,1
+84400,pool,Brute Force,1
+78478,pool,Brute Force,1
+81319,pool,Brute Force,1
+82576,pool,Brute Force,1
+87399,pool,Brute Force,1
+84009,pool,Brute Force,1
+80471,pool,Brute Force,1
+86866,pool,Brute Force,1
+81459,pool,Brute Force,1
+85322,pool,Brute Force,1
+80216,pool,Brute Force,1
+79420,pool,Brute Force,1
+78432,pool,Brute Force,1
+81118,pool,Brute Force,1
+83058,pool,Brute Force,1
+80160,pool,Brute Force,1
+84533,pool,Brute Force,1
+78047,pool,Brute Force,1
+87495,pool,Brute Force,1
+85929,pool,Brute Force,1
+80703,pool,Brute Force,1
+83456,pool,Brute Force,1
+80756,pool,Brute Force,1
+87578,pool,Brute Force,1
+80906,pool,Brute Force,1
+84163,pool,Brute Force,1
+86964,pool,Brute Force,1
+84261,pool,Brute Force,1
+85623,pool,Brute Force,1
+82755,pool,Brute Force,1
+81382,pool,Brute Force,1
+78358,pool,Brute Force,1
+86423,pool,Brute Force,1
+87631,pool,Brute Force,1
+83723,pool,Brute Force,1
+85842,pool,Brute Force,1
+86989,pool,Brute Force,1
+79332,pool,Brute Force,1
+80964,pool,Brute Force,1
+86070,pool,Brute Force,1
+84282,pool,Brute Force,1
+79411,pool,Brute Force,1
+83556,pool,Brute Force,1
+87291,pool,Brute Force,1
+81083,pool,Brute Force,1
+83927,pool,Brute Force,1
+85771,pool,Brute Force,1
+83954,pool,Brute Force,1
+86434,pool,Brute Force,1
+80830,pool,Brute Force,1
+82872,pool,Brute Force,1
+80820,pool,Brute Force,1
+82341,pool,Brute Force,1
+86078,pool,Brute Force,1
+86286,pool,Brute Force,1
+80947,pool,Brute Force,1
+79551,pool,Brute Force,1
+88543,pool,Web Attack,1
+87937,pool,Web Attack,1
+89440,pool,Web Attack,1
+89580,pool,Web Attack,1
+89422,pool,Web Attack,1
+89519,pool,Web Attack,1
+89074,pool,Web Attack,1
+88375,pool,Web Attack,1
+89511,pool,Web Attack,1
+88179,pool,Web Attack,1
+89143,pool,Web Attack,1
+89281,pool,Web Attack,1
+89659,pool,Web Attack,1
+88583,pool,Web Attack,1
+89636,pool,Web Attack,1
+88558,pool,Web Attack,1
+87957,pool,Web Attack,1
+89462,pool,Web Attack,1
+88940,pool,Web Attack,1
+88452,pool,Web Attack,1
+89475,pool,Web Attack,1
+88992,pool,Web Attack,1
+89336,pool,Web Attack,1
+88421,pool,Web Attack,1
+88506,pool,Web Attack,1
+88500,pool,Web Attack,1
+89755,pool,Web Attack,1
+89706,pool,Web Attack,1
+88400,pool,Web Attack,1
+89735,pool,Web Attack,1
+89385,pool,Web Attack,1
+90028,pool,Botnet ARES,1
+90072,pool,Botnet ARES,1
+90839,pool,Botnet ARES,1
+91753,pool,Botnet ARES,1
+90797,pool,Botnet ARES,1
+91737,pool,Botnet ARES,1
+90108,pool,Botnet ARES,1
+91237,pool,Botnet ARES,1
+90253,pool,Botnet ARES,1
+91241,pool,Botnet ARES,1
+90667,pool,Botnet ARES,1
+90567,pool,Botnet ARES,1
+90602,pool,Botnet ARES,1
+91003,pool,Botnet ARES,1
+91142,pool,Botnet ARES,1
+91781,pool,Botnet ARES,1
+91368,pool,Botnet ARES,1
+90645,pool,Botnet ARES,1
+91289,pool,Botnet ARES,1
+90324,pool,Botnet ARES,1
+91351,pool,Botnet ARES,1
+90363,pool,Botnet ARES,1
+91746,pool,Botnet ARES,1
+91327,pool,Botnet ARES,1
+90150,pool,Botnet ARES,1
+90644,pool,Botnet ARES,1
+91733,pool,Botnet ARES,1
+91745,pool,Botnet ARES,1
+90122,pool,Botnet ARES,1
+91826,pool,Infiltration,1
+91806,pool,Infiltration,1
+91825,pool,Infiltration,1
+91822,pool,Infiltration,1
+91828,pool,Infiltration,1
+91820,pool,Infiltration,1
+91804,pool,Infiltration,1
+91824,pool,Infiltration,1
+91816,pool,Infiltration,1
+91802,pool,Infiltration,1
