@@ -64,7 +64,20 @@ The code, splits and result files are released under the MIT License (see `LICEN
 
 ## Citation
 
-If you use this benchmark, please cite the paper [add the paper reference here] and the dataset:
+If you use this benchmark, please cite our paper:
+
+```bibtex
+@article{abdallah2026ids,
+  title={IDS-LLMBench: Benchmarking Different Large Language Models for Network Intrusion Detection},
+  author={Abdallah, Mustafa},
+  journal={arXiv preprint arXiv:2612.33507},
+  year={2026}
+}
+```
+
+Paper: https://arxiv.org/abs/2612.33507
+
+Please also cite the dataset:
 
 ```bibtex
 @misc{panigrahi2025ids2025,
